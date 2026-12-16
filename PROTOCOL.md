@@ -1,0 +1,35 @@
+# Prospective protocol — Framewise angular coverage
+
+Frozen before extraction/scoring of selected recorded trajectories and before synthetic collection. Implements the selected paper's anchor/movement stage, then evaluates uncertainty scope and a frame-score calibration extension. No JPTA/physical-array synthesis, capacity, packet delivery or full-paper reproduction claim.
+
+## A. Synthetic calibration and held-out movement
+
+18scenarios:U in[1,3,8],frameT in[.020,.160]seconds,meanvelocity in[0,40,80]deg/s. InitialmeanAoDs equallyspaced[-40,+40]forU>1and0forU1; alluserssamepositivevelocity andzeromeanacceleration. VariancesfixedfromTableII:2,10,5. Targetp=.97. Sourcegridi=1..100 at iT/100. Samecommonrange=maxindividualranges appliedaroundeachindividualanchorcenter.
+
+Methods:
+1.Sourcepointwise:unionover100per-timeGaussianintervals ±z_p sqrt(v(t)),per-usercenter,commonmaxwidth.
+2.Coefficientboxcontrol:GaussianmarginalBonferroniq=Phi^-1(1-(1-p)/(2*3U)); continuousmeanquadraticextrema over[0,T], expanded byq*(sqrt2+T*sqrt10+.5T²sqrt5),thencommonrange. Unionboundprotectsall3coefficients/alluserswithoutassuminguserindependence.
+3.Analyticalellipsoid:per-user3Dstandardnormalradiusq=sqrt(chi²_3^-1(1-(1-p)/U)); boundangularerrorforall[0,T]byq*sqrt(v(T)), aroundcontinuousmeanextrema,thencommonrange. GuaranteerequiresGaussianindependentstandardizedcoefficienterrorswithinuser(consistentwithEq7);userindependencenotrequiredbyunionbound.
+4.Splitframecalibration:32768Gaussianframes/scenario,counterpartheldout65536Gaussianframes/scenario. Frame score=max_u(max(theta_true_max-mu_max,mu_min-theta_true_min))/sqrt(v(T)), usingexactquadraticextrema on[0,T]. q=max(0,kthascending score),k=ceil((ncal+1)*p),notaninterpolatedquantile. Expandcontinuousmeanextrema byq sqrt(v(T)),thencommonrange. Thisusesanordinarysplit-conformalorderstatistic,notanewtheorem;coveragescopeisawholeexchangeableframewithfixedscenario/model.
+
+Gaussianerrors=independentstandardnormals×standarddeviations. Seedbase20261216+1000*scenarioindex;calibrationseedbase,heldoutbase+1. Secondaryshiftstressusesheldoutbase+2 with Student-t(df3)/sqrt3×standarddeviations,usingtheFROZENGaussianq;nospecificstresscalibration/tuning. AllarraysgeneratedwithNumPyPCG64/default_rng; dependenciespinnedbeforecollection. Primarydescriptiveendpoint:meanrelativecommon-range reduction ofsplitcalibrationversuscoefficientboxover18scenarios;retainnegativewidthgains. Secondary:modelcoverageallmethods/conditions,Wilson95%CIsforiidframecounts,calibrationradii,andpairedcoveragecounts. NoCIover18authoredsettings/no real-userinference. Exactcontinuousquadraticextrema useendpointsandinteriorvertexwhenvalid;nodependenceondenseplotgridforcoverage.
+
+## B. Recorded XR trace test
+
+DatasetZenodo10836884version1.2.0,CC-BY4.0,providerfilecacerumd.h5,size8501464477bytes. AcquireonlyHMDpx,py andtimestamps forALL33users,ALL3apps(hl,wr,pw),scene1,first60seconds(0<=t<=60),throughboundedcachedHTTPRange. ProviderMD5notindependentlycheckedunlesswholeobjectdownloaded;recordrangeSHAsandderivedsubsetSHA. Do notdownload/usedemographics,SSQs,medicalattributes,orientationsorcontrollerbuttons.
+
+Acquisitionselectionisfixedbeforepositionvaluesinspected. Allmissing/gapcasesretainedincoverageledger. DatacontinuousintervalCSVfromsameversionenforcesuninterruptedwindows;NaN/gapsneverspliced. HypotheticalBS(3m,0),BSdepartureangledegrees=atan2(py,3-px);thesearemappedobservedpositions,notactualradiochannelanglesatameasuredBS. Sourcepositionsalreadyinterpolatedat250Hz. Noextraresampling;timegridmustmatch4mswithin1e-8.
+
+ForhorizonsT20/160ms,causalpastwindow80msinclcurrentpoint(21samples),fitquadraticanglepredictionbyordinaryLSonpasttimes[-.08,0]. Frameoriginsstartt=.08thenstride.2suntilfutureT<=60s. Requireallpast/futurepositionvaluesfiniteandwithinoneprovidedcontinuousinterval. No outcome-dependentframefilter. Predictedmeancontinuousextrema computedanalytically,observedfuturecoverageONLYatpublished4mssamples;notcontinuous-motionguarantee. SourcebaselineusesitsTableIIvariancesand100pointanchorgridwiththecausalfitmeans(theta,omega,alpha);thefitisours,notthesource'sunspecifiedupstreamestimator. Includecoefficientboxandellipsoidcontrolsfortransparency,notasvalidatedreal-worldguarantees.
+
+CalibrationparticipantsIDsnotdivisibleby3(22);heldoutIDsdivisibleby3(11). Bothgroupsspanwireless/tetheredcollectionregimes;noidentity/demographicsused. Calibrationqperhorizonfrompooledcalibrationwindowframescore,orderstatisticrankceil((n+1)*.97),floor0. Noheldoutdata usedtoselectq. Usecalibrationmeanextremaboundsexpandedbyq sqrt(v(T));samefutureevaluationforbothmethods.
+
+Primaryrecordedendpoint:heldoutparticipant-macro mean angularrangechange(calibrated−source)forT160ms,eachparticipantmeanoverallvalidwindows/apps. Reportcoveragealongsidewidth;noisolatednarrowness=betterreliabilityclaim. AlsoT20ms,per-app,per-userandframecounts/missingledger. Paired95%clusterbootstrapover11heldoutparticipants,10000replicates,seed8172;equalparticipantweight,noti.i.d.windowCI. Calibrationwindowswithinauseraredependent;DO NOTclaimsplit-conformal97%populationcoverageontheserealframes. With22calibrationpeople,a nontrivial97%whole-new-personorderstatisticguaranteeisnotavailable(rankceil(23*.97)=23>22). Realportionisheldoutdescriptiveevaluation,notreliabilitycertification.
+
+## Validation and evidence
+
+Freezeprotocolandallinputselectionbeforedataread;pinrangeacquisitioncode. Afteracquisition,sealderivedinputbytesandcollectorbeforecollection. Preflight:independentquadratic-extremaoracleusingendpoints/vertexanddensegridcontainmentchecks,Gaussianquantile/chi²closedformCDFchecks,knownsyntheticframecoveragecases,causalfitexactquadraticrecovery. Independentcheckerimportsneithercollector noritsmathhelper;recomputesallsummarycounts/bounds/tracepredictionsfromsealedinputsandsavedoutputs. Preservefirstfailure/amendments. Freshlocalrepeatwithin1e-10fornon-timingnumericvalues,allinteger/logicalcountsandIDs/splits exact. Cloudreproductionmustbedistinguishedfromlocalexecutionbeforepublication.
+
+Savedvisualexamples:forrecordedheldoutconditions,first8validwindowsplusfirstsource-fail/calibrated-pass,firstsource-pass/calibrated-fail,bothfail,andsuccessintime/IDorder;showmissingcategoriesexplicitly. Selectionisforreplayonly,notendpointdefinition. SaveobservedAoD,causalprediction,bands,source/dataIDs,countsandscope. Modelvisualexamplesfirst8framesplusfirstcoveragefailuresbyfixedorder. Interactiveapplicationmustshowangularcoverage/widthtradeoff,correlated-real-datauncertaintyandcapacity-stage-not-runlimitsbeforeanydeepdetails. Noemails/forms/LinkedIn/Slack/Gmail.
+
+Pre-collection implementation note: recorded arctan2 angles are unwrapped within each past/future window to preserve a continuous angular branch. Unwrapping is forward-causal; the past portion is checked identical when the future is absent. No windows are dropped for crossing the angle branch. Coverage comparisons allow1e-10degrees numerical tolerance. SourceCSVlineendingsarepreservedasupstreambytesbeforeinputsealing;unrelatedgeneratedCSVmayuseLF.

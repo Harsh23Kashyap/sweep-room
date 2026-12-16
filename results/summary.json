@@ -1,0 +1,1142 @@
+{
+  "model": {
+    "scenarios": 18,
+    "gaussian_test_frames": 1179648,
+    "primary_mean_relative_width_reduction_vs_box": 0.18994921348033278,
+    "gaussian_coverage_range": {
+      "source": [
+        0.7540130615234375,
+        0.9698944091796875
+      ],
+      "box": [
+        0.9926910400390625,
+        0.9999237060546875
+      ],
+      "ellipsoid": [
+        0.996978759765625,
+        0.9987335205078125
+      ],
+      "calibrated": [
+        0.9677581787109375,
+        0.97393798828125
+      ]
+    },
+    "shift_coverage_range": {
+      "source": [
+        0.747711181640625,
+        0.9670867919921875
+      ],
+      "box": [
+        0.9205169677734375,
+        0.9909210205078125
+      ],
+      "ellipsoid": [
+        0.936767578125,
+        0.987701416015625
+      ],
+      "calibrated": [
+        0.8813323974609375,
+        0.967559814453125
+      ]
+    }
+  },
+  "recorded": [
+    {
+      "horizon": 0.02,
+      "heldout_users": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33
+      ],
+      "windows": 9600,
+      "participants": [
+        {
+          "user": 3,
+          "windows": 900,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.169896424103709
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.642639489530522
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.497823192254005
+            },
+            "calibrated": {
+              "coverage": 0.9511111111111111,
+              "mean_width_degrees": 0.039006219569583486
+            }
+          },
+          "calibrated_minus_source_degrees": -6.1308902045341265
+        },
+        {
+          "user": 6,
+          "windows": 900,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.200658860720151
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.6734792858941425
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.528662988617628
+            },
+            "calibrated": {
+              "coverage": 0.9477777777777778,
+              "mean_width_degrees": 0.06984601593320468
+            }
+          },
+          "calibrated_minus_source_degrees": -6.1308128447869485
+        },
+        {
+          "user": 9,
+          "windows": 900,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.165347807892872
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.637893734166074
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.493077436889557
+            },
+            "calibrated": {
+              "coverage": 0.9644444444444444,
+              "mean_width_degrees": 0.03426046420513515
+            }
+          },
+          "calibrated_minus_source_degrees": -6.131087343687739
+        },
+        {
+          "user": 12,
+          "windows": 900,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.1739650628311855
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.646609214486115
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.5017929172096
+            },
+            "calibrated": {
+              "coverage": 0.9755555555555555,
+              "mean_width_degrees": 0.04297594452517754
+            }
+          },
+          "calibrated_minus_source_degrees": -6.130989118306008
+        },
+        {
+          "user": 15,
+          "windows": 900,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.1840256106497895
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.656805944180677
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.511989646904162
+            },
+            "calibrated": {
+              "coverage": 0.95,
+              "mean_width_degrees": 0.05317267421973925
+            }
+          },
+          "calibrated_minus_source_degrees": -6.13085293643005
+        },
+        {
+          "user": 18,
+          "windows": 600,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.154304784784974
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.626362187972324
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.48154589069581
+            },
+            "calibrated": {
+              "coverage": 0.9916666666666667,
+              "mean_width_degrees": 0.022728918011385484
+            }
+          },
+          "calibrated_minus_source_degrees": -6.131575866773589
+        },
+        {
+          "user": 21,
+          "windows": 900,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.169921030316938
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.642512833401409
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.497696536124895
+            },
+            "calibrated": {
+              "coverage": 0.96,
+              "mean_width_degrees": 0.03887956344047119
+            }
+          },
+          "calibrated_minus_source_degrees": -6.131041466876468
+        },
+        {
+          "user": 24,
+          "windows": 900,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.169671625687583
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.642265038233358
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.497448740956841
+            },
+            "calibrated": {
+              "coverage": 0.94,
+              "mean_width_degrees": 0.03863176827241887
+            }
+          },
+          "calibrated_minus_source_degrees": -6.131039857415164
+        },
+        {
+          "user": 27,
+          "windows": 900,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.168157469544367
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.640782378055606
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.495966080779091
+            },
+            "calibrated": {
+              "coverage": 0.9633333333333334,
+              "mean_width_degrees": 0.037149108094668135
+            }
+          },
+          "calibrated_minus_source_degrees": -6.131008361449699
+        },
+        {
+          "user": 30,
+          "windows": 900,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.158945284913607
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.631215195238993
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.486398897962479
+            },
+            "calibrated": {
+              "coverage": 0.9733333333333334,
+              "mean_width_degrees": 0.027581925278055596
+            }
+          },
+          "calibrated_minus_source_degrees": -6.131363359635552
+        },
+        {
+          "user": 33,
+          "windows": 900,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.170644167772452
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 7.643315070123823
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 8.498498772847308
+            },
+            "calibrated": {
+              "coverage": 0.9411111111111111,
+              "mean_width_degrees": 0.039681800162884286
+            }
+          },
+          "calibrated_minus_source_degrees": -6.130962367609569
+        }
+      ],
+      "methods": {
+        "source": {
+          "participant_macro_coverage": 1.0,
+          "participant_macro_width_degrees": 6.171412557201603
+        },
+        "box": {
+          "participant_macro_coverage": 1.0,
+          "participant_macro_width_degrees": 7.643989124662095
+        },
+        "ellipsoid": {
+          "participant_macro_coverage": 1.0,
+          "participant_macro_width_degrees": 8.499172827385578
+        },
+        "calibrated": {
+          "participant_macro_coverage": 0.9598484848484847,
+          "participant_macro_width_degrees": 0.0403558547011567
+        }
+      },
+      "calibrated_minus_source_degrees": -6.131056702500445,
+      "participant_cluster_bootstrap95": [
+        -6.13119644064125,
+        -6.130942545067582
+      ],
+      "source_calibrated_paired": {
+        "fix": 0,
+        "loss": 395
+      },
+      "applications": {
+        "hl": {
+          "windows": 3300,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "width_degrees": 6.157767073574339
+            },
+            "box": {
+              "coverage": 1.0,
+              "width_degrees": 7.630065337896062
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "width_degrees": 8.485249040619546
+            },
+            "calibrated": {
+              "coverage": 0.9806060606060606,
+              "width_degrees": 0.026432067935123347
+            }
+          }
+        },
+        "wr": {
+          "windows": 3300,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "width_degrees": 6.169765445587853
+            },
+            "box": {
+              "coverage": 1.0,
+              "width_degrees": 7.642342252709275
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "width_degrees": 8.49752595543276
+            },
+            "calibrated": {
+              "coverage": 0.9566666666666667,
+              "width_degrees": 0.03870898274833585
+            }
+          }
+        },
+        "pw": {
+          "windows": 3000,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "width_degrees": 6.189945189208379
+            },
+            "box": {
+              "coverage": 1.0,
+              "width_degrees": 7.662879542921812
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "width_degrees": 8.518063245645298
+            },
+            "calibrated": {
+              "coverage": 0.9373333333333334,
+              "width_degrees": 0.05924627296087344
+            }
+          }
+        }
+      }
+    },
+    {
+      "horizon": 0.16,
+      "heldout_users": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33
+      ],
+      "windows": 9568,
+      "participants": [
+        {
+          "user": 3,
+          "windows": 897,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.659577608439822
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.303193281527683
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.250835907437015
+            },
+            "calibrated": {
+              "coverage": 0.9542920847268673,
+              "mean_width_degrees": 0.5159325770590554
+            }
+          },
+          "calibrated_minus_source_degrees": -6.143645031380766
+        },
+        {
+          "user": 6,
+          "windows": 897,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.920746848534436
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.552974192584406
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.500616818493738
+            },
+            "calibrated": {
+              "coverage": 0.9342251950947603,
+              "mean_width_degrees": 0.7657134881157782
+            }
+          },
+          "calibrated_minus_source_degrees": -6.155033360418659
+        },
+        {
+          "user": 9,
+          "windows": 897,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.633405612375816
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.25553563823274
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.203178264142068
+            },
+            "calibrated": {
+              "coverage": 0.9620958751393534,
+              "mean_width_degrees": 0.46827493376410884
+            }
+          },
+          "calibrated_minus_source_degrees": -6.165130678611706
+        },
+        {
+          "user": 12,
+          "windows": 897,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.6983990318968845
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.329917115708898
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.27755974161823
+            },
+            "calibrated": {
+              "coverage": 0.967670011148272,
+              "mean_width_degrees": 0.5426564112402698
+            }
+          },
+          "calibrated_minus_source_degrees": -6.155742620656614
+        },
+        {
+          "user": 15,
+          "windows": 897,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.779156156379605
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.422280139564839
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.369922765474168
+            },
+            "calibrated": {
+              "coverage": 0.9241917502787068,
+              "mean_width_degrees": 0.6350194350962088
+            }
+          },
+          "calibrated_minus_source_degrees": -6.144136721283395
+        },
+        {
+          "user": 18,
+          "windows": 598,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.563837586480514
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.148837358473347
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.096479984382677
+            },
+            "calibrated": {
+              "coverage": 0.9899665551839465,
+              "mean_width_degrees": 0.36157665400471867
+            }
+          },
+          "calibrated_minus_source_degrees": -6.202260932475795
+        },
+        {
+          "user": 21,
+          "windows": 897,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.664887084902643
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.293568665260754
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.241211291170082
+            },
+            "calibrated": {
+              "coverage": 0.9643255295429208,
+              "mean_width_degrees": 0.5063079607921229
+            }
+          },
+          "calibrated_minus_source_degrees": -6.15857912411052
+        },
+        {
+          "user": 24,
+          "windows": 897,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.667834755321951
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.303581209462864
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.251223835372194
+            },
+            "calibrated": {
+              "coverage": 0.9542920847268673,
+              "mean_width_degrees": 0.5163205049942354
+            }
+          },
+          "calibrated_minus_source_degrees": -6.151514250327715
+        },
+        {
+          "user": 27,
+          "windows": 897,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.6440280764881
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.275293531207506
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.222936157116834
+            },
+            "calibrated": {
+              "coverage": 0.9710144927536232,
+              "mean_width_degrees": 0.4880328267388759
+            }
+          },
+          "calibrated_minus_source_degrees": -6.155995249749224
+        },
+        {
+          "user": 30,
+          "windows": 897,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.592859561981213
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.193374787924853
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.141017413834184
+            },
+            "calibrated": {
+              "coverage": 0.987736900780379,
+              "mean_width_degrees": 0.4061140834562241
+            }
+          },
+          "calibrated_minus_source_degrees": -6.186745478524989
+        },
+        {
+          "user": 33,
+          "windows": 897,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "mean_width_degrees": 6.662680026821869
+            },
+            "box": {
+              "coverage": 1.0,
+              "mean_width_degrees": 10.29930602435816
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "mean_width_degrees": 9.246948650267491
+            },
+            "calibrated": {
+              "coverage": 0.9587513935340022,
+              "mean_width_degrees": 0.5120453198895316
+            }
+          },
+          "calibrated_minus_source_degrees": -6.150634706932336
+        }
+      ],
+      "methods": {
+        "source": {
+          "participant_macro_coverage": 1.0,
+          "participant_macro_width_degrees": 6.680673849965714
+        },
+        "box": {
+          "participant_macro_coverage": 1.0,
+          "participant_macro_width_degrees": 10.307078358573278
+        },
+        "ellipsoid": {
+          "participant_macro_coverage": 1.0,
+          "participant_macro_width_degrees": 9.254720984482606
+        },
+        "calibrated": {
+          "participant_macro_coverage": 0.9607783520826998,
+          "participant_macro_width_degrees": 0.5198176541046481
+        }
+      },
+      "calibrated_minus_source_degrees": -6.160856195861066,
+      "participant_cluster_bootstrap95": [
+        -6.172021178607458,
+        -6.151775583085258
+      ],
+      "source_calibrated_paired": {
+        "fix": 0,
+        "loss": 384
+      },
+      "applications": {
+        "hl": {
+          "windows": 3289,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "width_degrees": 6.576129607776355
+            },
+            "box": {
+              "coverage": 1.0,
+              "width_degrees": 10.183650632297683
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "width_degrees": 9.131293258207013
+            },
+            "calibrated": {
+              "coverage": 0.9817573730617208,
+              "width_degrees": 0.3963899278290533
+            }
+          }
+        },
+        "wr": {
+          "windows": 3289,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "width_degrees": 6.662089083067741
+            },
+            "box": {
+              "coverage": 1.0,
+              "width_degrees": 10.287908153790049
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "width_degrees": 9.235550779699379
+            },
+            "calibrated": {
+              "coverage": 0.9626026147765279,
+              "width_degrees": 0.5006474493214189
+            }
+          }
+        },
+        "pw": {
+          "windows": 2990,
+          "methods": {
+            "source": {
+              "coverage": 1.0,
+              "width_degrees": 6.827799386310298
+            },
+            "box": {
+              "coverage": 1.0,
+              "width_degrees": 10.479760182747977
+            },
+            "ellipsoid": {
+              "coverage": 1.0,
+              "width_degrees": 9.427402808657307
+            },
+            "calibrated": {
+              "coverage": 0.9327759197324414,
+              "width_degrees": 0.6924994782793475
+            }
+          }
+        }
+      }
+    }
+  ],
+  "recorded_primary": {
+    "horizon": 0.16,
+    "heldout_users": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33
+    ],
+    "windows": 9568,
+    "participants": [
+      {
+        "user": 3,
+        "windows": 897,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.659577608439822
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.303193281527683
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.250835907437015
+          },
+          "calibrated": {
+            "coverage": 0.9542920847268673,
+            "mean_width_degrees": 0.5159325770590554
+          }
+        },
+        "calibrated_minus_source_degrees": -6.143645031380766
+      },
+      {
+        "user": 6,
+        "windows": 897,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.920746848534436
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.552974192584406
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.500616818493738
+          },
+          "calibrated": {
+            "coverage": 0.9342251950947603,
+            "mean_width_degrees": 0.7657134881157782
+          }
+        },
+        "calibrated_minus_source_degrees": -6.155033360418659
+      },
+      {
+        "user": 9,
+        "windows": 897,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.633405612375816
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.25553563823274
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.203178264142068
+          },
+          "calibrated": {
+            "coverage": 0.9620958751393534,
+            "mean_width_degrees": 0.46827493376410884
+          }
+        },
+        "calibrated_minus_source_degrees": -6.165130678611706
+      },
+      {
+        "user": 12,
+        "windows": 897,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.6983990318968845
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.329917115708898
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.27755974161823
+          },
+          "calibrated": {
+            "coverage": 0.967670011148272,
+            "mean_width_degrees": 0.5426564112402698
+          }
+        },
+        "calibrated_minus_source_degrees": -6.155742620656614
+      },
+      {
+        "user": 15,
+        "windows": 897,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.779156156379605
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.422280139564839
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.369922765474168
+          },
+          "calibrated": {
+            "coverage": 0.9241917502787068,
+            "mean_width_degrees": 0.6350194350962088
+          }
+        },
+        "calibrated_minus_source_degrees": -6.144136721283395
+      },
+      {
+        "user": 18,
+        "windows": 598,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.563837586480514
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.148837358473347
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.096479984382677
+          },
+          "calibrated": {
+            "coverage": 0.9899665551839465,
+            "mean_width_degrees": 0.36157665400471867
+          }
+        },
+        "calibrated_minus_source_degrees": -6.202260932475795
+      },
+      {
+        "user": 21,
+        "windows": 897,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.664887084902643
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.293568665260754
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.241211291170082
+          },
+          "calibrated": {
+            "coverage": 0.9643255295429208,
+            "mean_width_degrees": 0.5063079607921229
+          }
+        },
+        "calibrated_minus_source_degrees": -6.15857912411052
+      },
+      {
+        "user": 24,
+        "windows": 897,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.667834755321951
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.303581209462864
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.251223835372194
+          },
+          "calibrated": {
+            "coverage": 0.9542920847268673,
+            "mean_width_degrees": 0.5163205049942354
+          }
+        },
+        "calibrated_minus_source_degrees": -6.151514250327715
+      },
+      {
+        "user": 27,
+        "windows": 897,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.6440280764881
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.275293531207506
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.222936157116834
+          },
+          "calibrated": {
+            "coverage": 0.9710144927536232,
+            "mean_width_degrees": 0.4880328267388759
+          }
+        },
+        "calibrated_minus_source_degrees": -6.155995249749224
+      },
+      {
+        "user": 30,
+        "windows": 897,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.592859561981213
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.193374787924853
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.141017413834184
+          },
+          "calibrated": {
+            "coverage": 0.987736900780379,
+            "mean_width_degrees": 0.4061140834562241
+          }
+        },
+        "calibrated_minus_source_degrees": -6.186745478524989
+      },
+      {
+        "user": 33,
+        "windows": 897,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "mean_width_degrees": 6.662680026821869
+          },
+          "box": {
+            "coverage": 1.0,
+            "mean_width_degrees": 10.29930602435816
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "mean_width_degrees": 9.246948650267491
+          },
+          "calibrated": {
+            "coverage": 0.9587513935340022,
+            "mean_width_degrees": 0.5120453198895316
+          }
+        },
+        "calibrated_minus_source_degrees": -6.150634706932336
+      }
+    ],
+    "methods": {
+      "source": {
+        "participant_macro_coverage": 1.0,
+        "participant_macro_width_degrees": 6.680673849965714
+      },
+      "box": {
+        "participant_macro_coverage": 1.0,
+        "participant_macro_width_degrees": 10.307078358573278
+      },
+      "ellipsoid": {
+        "participant_macro_coverage": 1.0,
+        "participant_macro_width_degrees": 9.254720984482606
+      },
+      "calibrated": {
+        "participant_macro_coverage": 0.9607783520826998,
+        "participant_macro_width_degrees": 0.5198176541046481
+      }
+    },
+    "calibrated_minus_source_degrees": -6.160856195861066,
+    "participant_cluster_bootstrap95": [
+      -6.172021178607458,
+      -6.151775583085258
+    ],
+    "source_calibrated_paired": {
+      "fix": 0,
+      "loss": 384
+    },
+    "applications": {
+      "hl": {
+        "windows": 3289,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "width_degrees": 6.576129607776355
+          },
+          "box": {
+            "coverage": 1.0,
+            "width_degrees": 10.183650632297683
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "width_degrees": 9.131293258207013
+          },
+          "calibrated": {
+            "coverage": 0.9817573730617208,
+            "width_degrees": 0.3963899278290533
+          }
+        }
+      },
+      "wr": {
+        "windows": 3289,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "width_degrees": 6.662089083067741
+          },
+          "box": {
+            "coverage": 1.0,
+            "width_degrees": 10.287908153790049
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "width_degrees": 9.235550779699379
+          },
+          "calibrated": {
+            "coverage": 0.9626026147765279,
+            "width_degrees": 0.5006474493214189
+          }
+        }
+      },
+      "pw": {
+        "windows": 2990,
+        "methods": {
+          "source": {
+            "coverage": 1.0,
+            "width_degrees": 6.827799386310298
+          },
+          "box": {
+            "coverage": 1.0,
+            "width_degrees": 10.479760182747977
+          },
+          "ellipsoid": {
+            "coverage": 1.0,
+            "width_degrees": 9.427402808657307
+          },
+          "calibrated": {
+            "coverage": 0.9327759197324414,
+            "width_degrees": 0.6924994782793475
+          }
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Authored Gaussian model and variance-matched Student-t shift are not radio experiments.",
+    "Recorded windows are dependent and the angle uses a hypothetical base station.",
+    "No 97% new-person conformal guarantee; no radio, capacity, hardware or throughput claim."
+  ]
+}

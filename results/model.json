@@ -1,0 +1,4934 @@
+[
+  {
+    "id": "model-u1-t20-v0-gaussian",
+    "scenario": "model-u1-t20-v0",
+    "family": "gaussian",
+    "users": 1,
+    "horizon": 0.02,
+    "velocity": 0.0,
+    "seed": 20261216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.1813405312576584,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -3.0720388351412793,
+          3.0720388351412793
+        ]
+      ],
+      "box": [
+        [
+          -3.806834430581528,
+          3.806834430581528
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.2344262819432705,
+          4.2344262819432705
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.0879648580120564,
+          3.0879648580120564
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63553,
+        "coverage": 0.9697418212890625,
+        "wilson95": [
+          0.9684025703163859,
+          0.9710260067070269
+        ],
+        "common_width": 6.144077670282559,
+        "mask_file": "model-masks/model-u1-t20-v0-gaussian-source.bin",
+        "mask_sha256": "54fef694a0b0b30e693aca6357e5a2cf4710ced0c8a5efbbfb81c866c7978537"
+      },
+      "box": {
+        "covered": 65057,
+        "coverage": 0.9926910400390625,
+        "wilson95": [
+          0.992009398980247,
+          0.9933149253175921
+        ],
+        "common_width": 7.613668861163056,
+        "mask_file": "model-masks/model-u1-t20-v0-gaussian-box.bin",
+        "mask_sha256": "d1725e2707ebd3c8ccf47500b858cb47e551fa537780bfc8860339c7fb3cdc3e"
+      },
+      "ellipsoid": {
+        "covered": 65355,
+        "coverage": 0.9972381591796875,
+        "wilson95": [
+          0.9968061737186159,
+          0.9976118558237571
+        ],
+        "common_width": 8.468852563886541,
+        "mask_file": "model-masks/model-u1-t20-v0-gaussian-ellipsoid.bin",
+        "mask_sha256": "21e864b6eb1876843e44315d5e7b5054702d99265d566e43b887c14d49e3e66d"
+      },
+      "calibrated": {
+        "covered": 63609,
+        "coverage": 0.9705963134765625,
+        "wilson95": [
+          0.9692750878895537,
+          0.9718623733408855
+        ],
+        "common_width": 6.175929716024113,
+        "mask_file": "model-masks/model-u1-t20-v0-gaussian-calibrated.bin",
+        "mask_sha256": "1bbe1bfcf9b8ae9babafd1040cd5587e5c15a61007de54aea4b913a770ffaf2b"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 56,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u1-t20-v0-student-t3-shift",
+    "scenario": "model-u1-t20-v0",
+    "family": "student-t3-shift",
+    "users": 1,
+    "horizon": 0.02,
+    "velocity": 0.0,
+    "seed": 20261216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.1813405312576584,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -3.0720388351412793,
+          3.0720388351412793
+        ]
+      ],
+      "box": [
+        [
+          -3.806834430581528,
+          3.806834430581528
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.2344262819432705,
+          4.2344262819432705
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.0879648580120564,
+          3.0879648580120564
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63233,
+        "coverage": 0.9648590087890625,
+        "wilson95": [
+          0.9634217741589454,
+          0.9662417502528874
+        ],
+        "common_width": 6.144077670282559,
+        "mask_file": "model-masks/model-u1-t20-v0-student-t3-shift-source.bin",
+        "mask_sha256": "c23a53d8837fa31deb2d7064258ed79704db38680af37380663bcd934d88d20f"
+      },
+      "box": {
+        "covered": 64241,
+        "coverage": 0.9802398681640625,
+        "wilson95": [
+          0.9791458408647944,
+          0.9812775992735154
+        ],
+        "common_width": 7.613668861163056,
+        "mask_file": "model-masks/model-u1-t20-v0-student-t3-shift-box.bin",
+        "mask_sha256": "efae346f7c9178fc4a7e5df6e434e9df144081ba1b55a4cb7cb6a8353c95258f"
+      },
+      "ellipsoid": {
+        "covered": 64588,
+        "coverage": 0.98553466796875,
+        "wilson95": [
+          0.9845916627628922,
+          0.9864207563010999
+        ],
+        "common_width": 8.468852563886541,
+        "mask_file": "model-masks/model-u1-t20-v0-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "b10fa659f3af098d2fd1581cf614d5c50f6b3ae0be5b5d40f5cb97bd0e47813e"
+      },
+      "calibrated": {
+        "covered": 63266,
+        "coverage": 0.965362548828125,
+        "wilson95": [
+          0.9639350536235899,
+          0.9667354918388121
+        ],
+        "common_width": 6.175929716024113,
+        "mask_file": "model-masks/model-u1-t20-v0-student-t3-shift-calibrated.bin",
+        "mask_sha256": "968319132c5e510be202e6a57eaa851297f7c10163bf1422df68b0053235b8ed"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 33,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u1-t20-v40-gaussian",
+    "scenario": "model-u1-t20-v40",
+    "family": "gaussian",
+    "users": 1,
+    "horizon": 0.02,
+    "velocity": 40.0,
+    "seed": 20262216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.1738414784482267,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -3.060971550452546,
+          3.8720388351412796
+        ]
+      ],
+      "box": [
+        [
+          -3.8068344305815285,
+          4.606834430581529
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.23442628194327,
+          5.03442628194327
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.0773489953294195,
+          3.8773489953294193
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63558,
+        "coverage": 0.969818115234375,
+        "wilson95": [
+          0.96848046220386,
+          0.9711006937666088
+        ],
+        "common_width": 6.933010385593826,
+        "mask_file": "model-masks/model-u1-t20-v40-gaussian-source.bin",
+        "mask_sha256": "1033a22ae19100ecc2f6b7f2a8519aa750e423fc9641cc75c9ad3c45b64b4a1d"
+      },
+      "box": {
+        "covered": 65065,
+        "coverage": 0.9928131103515625,
+        "wilson95": [
+          0.9921368853432395,
+          0.9934315652698891
+        ],
+        "common_width": 8.413668861163057,
+        "mask_file": "model-masks/model-u1-t20-v40-gaussian-box.bin",
+        "mask_sha256": "33b03f5ba1197d4a48419a6cd18c2320dc6a05f4dff4b98c1b0d28add4085496"
+      },
+      "ellipsoid": {
+        "covered": 65351,
+        "coverage": 0.9971771240234375,
+        "wilson95": [
+          0.9967407508829516,
+          0.9975552155017766
+        ],
+        "common_width": 9.26885256388654,
+        "mask_file": "model-masks/model-u1-t20-v40-gaussian-ellipsoid.bin",
+        "mask_sha256": "822a9d5f19443a51ceca830a7689fd638ce9eebdfa6e653000313b25df21e88a"
+      },
+      "calibrated": {
+        "covered": 63600,
+        "coverage": 0.970458984375,
+        "wilson95": [
+          0.9691348426299905,
+          0.9717279764957482
+        ],
+        "common_width": 6.954697990658839,
+        "mask_file": "model-masks/model-u1-t20-v40-gaussian-calibrated.bin",
+        "mask_sha256": "a7e9ce28d7e2e027f3216788a6cf79739124e0ac7305af49c9642de674db950e"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 42,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u1-t20-v40-student-t3-shift",
+    "scenario": "model-u1-t20-v40",
+    "family": "student-t3-shift",
+    "users": 1,
+    "horizon": 0.02,
+    "velocity": 40.0,
+    "seed": 20262216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.1738414784482267,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -3.060971550452546,
+          3.8720388351412796
+        ]
+      ],
+      "box": [
+        [
+          -3.8068344305815285,
+          4.606834430581529
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.23442628194327,
+          5.03442628194327
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.0773489953294195,
+          3.8773489953294193
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63348,
+        "coverage": 0.96661376953125,
+        "wilson95": [
+          0.9652108224233349,
+          0.9679620177707844
+        ],
+        "common_width": 6.933010385593826,
+        "mask_file": "model-masks/model-u1-t20-v40-student-t3-shift-source.bin",
+        "mask_sha256": "b7c0304e7227edf51fa2451fec3d46ac842c5403fcbcc397c30c53fa274be695"
+      },
+      "box": {
+        "covered": 64257,
+        "coverage": 0.9804840087890625,
+        "wilson95": [
+          0.979396435414364,
+          0.9815152573545249
+        ],
+        "common_width": 8.413668861163057,
+        "mask_file": "model-masks/model-u1-t20-v40-student-t3-shift-box.bin",
+        "mask_sha256": "f2fbe4b05e16ffe45965a93715bb188bfe36a4f6ba9aecac71ec69b230206a96"
+      },
+      "ellipsoid": {
+        "covered": 64565,
+        "coverage": 0.9851837158203125,
+        "wilson95": [
+          0.9842298793896932,
+          0.9860806765178415
+        ],
+        "common_width": 9.26885256388654,
+        "mask_file": "model-masks/model-u1-t20-v40-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "a25799ac0b50c4f1ff8c5b99209f1cce4559cf34bd79f0a1f82f60be8cbb2433"
+      },
+      "calibrated": {
+        "covered": 63372,
+        "coverage": 0.96697998046875,
+        "wilson95": [
+          0.9655843146638877,
+          0.9683209044761002
+        ],
+        "common_width": 6.954697990658839,
+        "mask_file": "model-masks/model-u1-t20-v40-student-t3-shift-calibrated.bin",
+        "mask_sha256": "c7e02c49c8e0b63c4319d5ba8f3ba6fe19c437052a34e6e1816c410085dc9c6f"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 24,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u1-t20-v80-gaussian",
+    "scenario": "model-u1-t20-v80",
+    "family": "gaussian",
+    "users": 1,
+    "horizon": 0.02,
+    "velocity": 80.0,
+    "seed": 20263216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.1798592393885334,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -3.052971550452546,
+          4.672038835141279
+        ]
+      ],
+      "box": [
+        [
+          -3.806834430581528,
+          5.406834430581528
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.23442628194327,
+          5.834426281943271
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.0858679010396024,
+          4.685867901039602
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63563,
+        "coverage": 0.9698944091796875,
+        "wilson95": [
+          0.9685583563143783,
+          0.9711753786031465
+        ],
+        "common_width": 7.7250103855938255,
+        "mask_file": "model-masks/model-u1-t20-v80-gaussian-source.bin",
+        "mask_sha256": "57fb088e1f358313b2f5569d1552d707028bf6d739e0cf3d926857515e161e43"
+      },
+      "box": {
+        "covered": 65060,
+        "coverage": 0.99273681640625,
+        "wilson95": [
+          0.9920572009125667,
+          0.9933586707535059
+        ],
+        "common_width": 9.213668861163056,
+        "mask_file": "model-masks/model-u1-t20-v80-gaussian-box.bin",
+        "mask_sha256": "7c9c76af9a393284985b9266d5459d831cf30e8ac5f41d88c9b6e9da88ea3400"
+      },
+      "ellipsoid": {
+        "covered": 65367,
+        "coverage": 0.9974212646484375,
+        "wilson95": [
+          0.9970027426202278,
+          0.9977814763950795
+        ],
+        "common_width": 10.06885256388654,
+        "mask_file": "model-masks/model-u1-t20-v80-gaussian-ellipsoid.bin",
+        "mask_sha256": "1e57ad78472da5904b722a45bfcc7ff209e9183d024266688e27dc60b654786a"
+      },
+      "calibrated": {
+        "covered": 63647,
+        "coverage": 0.9711761474609375,
+        "wilson95": [
+          0.9698673176298287,
+          0.9724297435982356
+        ],
+        "common_width": 7.7717358020792044,
+        "mask_file": "model-masks/model-u1-t20-v80-gaussian-calibrated.bin",
+        "mask_sha256": "aa0f42945866f726d73a103ec8c725531444445d3ee2ebd21f7aedc982d12f6a"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 84,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u1-t20-v80-student-t3-shift",
+    "scenario": "model-u1-t20-v80",
+    "family": "student-t3-shift",
+    "users": 1,
+    "horizon": 0.02,
+    "velocity": 80.0,
+    "seed": 20263216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.1798592393885334,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -3.052971550452546,
+          4.672038835141279
+        ]
+      ],
+      "box": [
+        [
+          -3.806834430581528,
+          5.406834430581528
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.23442628194327,
+          5.834426281943271
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.0858679010396024,
+          4.685867901039602
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63369,
+        "coverage": 0.9669342041015625,
+        "wilson95": [
+          0.9655376256898116,
+          0.9682760460819426
+        ],
+        "common_width": 7.7250103855938255,
+        "mask_file": "model-masks/model-u1-t20-v80-student-t3-shift-source.bin",
+        "mask_sha256": "41966ccd069206a56947fdd267761ef0ee27dc99a0a41f9d2a5059d28d0f8d80"
+      },
+      "box": {
+        "covered": 64313,
+        "coverage": 0.9813385009765625,
+        "wilson95": [
+          0.9802738607185613,
+          0.9823467162573543
+        ],
+        "common_width": 9.213668861163056,
+        "mask_file": "model-masks/model-u1-t20-v80-student-t3-shift-box.bin",
+        "mask_sha256": "58c106c8eb9b561445632a82c0f7a7c71e3098fb09bac03984a0cf2335751ff4"
+      },
+      "ellipsoid": {
+        "covered": 64610,
+        "coverage": 0.985870361328125,
+        "wilson95": [
+          0.9849378457762349,
+          0.9867459206548034
+        ],
+        "common_width": 10.06885256388654,
+        "mask_file": "model-masks/model-u1-t20-v80-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "9582a4d2df3b69057f24da1f2c631415b8b7300a3880e5f642bf1aa9461ec53c"
+      },
+      "calibrated": {
+        "covered": 63410,
+        "coverage": 0.967559814453125,
+        "wilson95": [
+          0.9661757696198463,
+          0.9688890495177667
+        ],
+        "common_width": 7.7717358020792044,
+        "mask_file": "model-masks/model-u1-t20-v80-student-t3-shift-calibrated.bin",
+        "mask_sha256": "ba110121575b9825164968eca7ceb50ca0ad14b700a1c84158fad685e6a0c772"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 41,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u1-t160-v0-gaussian",
+    "scenario": "model-u1-t160-v0",
+    "family": "gaussian",
+    "users": 1,
+    "horizon": 0.16,
+    "velocity": 0.0,
+    "seed": 20264216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.236850851030309,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -3.2600645946332767,
+          3.2600645946332767
+        ]
+      ],
+      "box": [
+        [
+          -5.019775266111052,
+          5.019775266111052
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.493596579065717,
+          4.493596579065717
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.3603569410025975,
+          3.3603569410025975
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63273,
+        "coverage": 0.9654693603515625,
+        "wilson95": [
+          0.964043941227133,
+          0.9668402147611473
+        ],
+        "common_width": 6.520129189266553,
+        "mask_file": "model-masks/model-u1-t160-v0-gaussian-source.bin",
+        "mask_sha256": "dac4b1bf3d49d8ecfbd3fd476658eae8c6b915d1be1f2c53df1738c5c5d6caee"
+      },
+      "box": {
+        "covered": 65481,
+        "coverage": 0.9991607666015625,
+        "wilson95": [
+          0.9989078930332961,
+          0.9993551259748866
+        ],
+        "common_width": 10.039550532222105,
+        "mask_file": "model-masks/model-u1-t160-v0-gaussian-box.bin",
+        "mask_sha256": "acaab3ad424e53215e65dcbf2b92079f55f1a0397e8159918244944f97fe1d88"
+      },
+      "ellipsoid": {
+        "covered": 65338,
+        "coverage": 0.996978759765625,
+        "wilson95": [
+          0.9965284463156519,
+          0.9973708148067311
+        ],
+        "common_width": 8.987193158131435,
+        "mask_file": "model-masks/model-u1-t160-v0-gaussian-ellipsoid.bin",
+        "mask_sha256": "a9ca54b2eba9d4f2b9d3bd2832785babadf22c0e1b0edee9f99b0b23ac5c1ff3"
+      },
+      "calibrated": {
+        "covered": 63633,
+        "coverage": 0.9709625244140625,
+        "wilson95": [
+          0.9696491119630216,
+          0.9722207282132861
+        ],
+        "common_width": 6.720713882005195,
+        "mask_file": "model-masks/model-u1-t160-v0-gaussian-calibrated.bin",
+        "mask_sha256": "bcb6dd3d5b74ca4e5c05730f48df5ccec96eb60f4252c8cc7555ed1bb2a54bd7"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 360,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u1-t160-v0-student-t3-shift",
+    "scenario": "model-u1-t160-v0",
+    "family": "student-t3-shift",
+    "users": 1,
+    "horizon": 0.16,
+    "velocity": 0.0,
+    "seed": 20264216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.236850851030309,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -3.2600645946332767,
+          3.2600645946332767
+        ]
+      ],
+      "box": [
+        [
+          -5.019775266111052,
+          5.019775266111052
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.493596579065717,
+          4.493596579065717
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.3603569410025975,
+          3.3603569410025975
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63153,
+        "coverage": 0.9636383056640625,
+        "wilson95": [
+          0.9621777796474495,
+          0.9650444816114883
+        ],
+        "common_width": 6.520129189266553,
+        "mask_file": "model-masks/model-u1-t160-v0-student-t3-shift-source.bin",
+        "mask_sha256": "77366e9f5a9a8e533b5ea991c8e883fc3e63b54caa9c147eff5f6d0d01f8ab82"
+      },
+      "box": {
+        "covered": 64850,
+        "coverage": 0.989532470703125,
+        "wilson95": [
+          0.9887240792973577,
+          0.9902834765923656
+        ],
+        "common_width": 10.039550532222105,
+        "mask_file": "model-masks/model-u1-t160-v0-student-t3-shift-box.bin",
+        "mask_sha256": "646aa02af7b2ed9e9c76a4ee3b3fd45468e4e3197bf2d9a084941fa5d90d6cef"
+      },
+      "ellipsoid": {
+        "covered": 64588,
+        "coverage": 0.98553466796875,
+        "wilson95": [
+          0.9845916627628922,
+          0.9864207563010999
+        ],
+        "common_width": 8.987193158131435,
+        "mask_file": "model-masks/model-u1-t160-v0-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "28d000b735ff7d81f101afbe5bb5cfd111be5e0c302fd74227c8c52cf2a89dd2"
+      },
+      "calibrated": {
+        "covered": 63320,
+        "coverage": 0.9661865234375,
+        "wilson95": [
+          0.9647751373524693,
+          0.9675432607381367
+        ],
+        "common_width": 6.720713882005195,
+        "mask_file": "model-masks/model-u1-t160-v0-student-t3-shift-calibrated.bin",
+        "mask_sha256": "2b58846992dd987ed58d886f3e1d2c60e6c3c076b3820ed55ab05ffd44f75094"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 167,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u1-t160-v40-gaussian",
+    "scenario": "model-u1-t160-v40",
+    "family": "gaussian",
+    "users": 1,
+    "horizon": 0.16,
+    "velocity": 40.0,
+    "seed": 20265216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.0876343243617312,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -3.004990884914827,
+          9.660064594633276
+        ]
+      ],
+      "box": [
+        [
+          -5.019775266111053,
+          11.419775266111053
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.493596579065716,
+          10.893596579065719
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.136193228490386,
+          9.536193228490387
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63450,
+        "coverage": 0.968170166015625,
+        "wilson95": [
+          0.9667984787835323,
+          0.9694869719305282
+        ],
+        "common_width": 12.665055479548103,
+        "mask_file": "model-masks/model-u1-t160-v40-gaussian-source.bin",
+        "mask_sha256": "39b9204605dc7e5e11c75080796b073efb9fb9945a98a1867e6b38003129f5a5"
+      },
+      "box": {
+        "covered": 65485,
+        "coverage": 0.9992218017578125,
+        "wilson95": [
+          0.9989770581509352,
+          0.9994080240148921
+        ],
+        "common_width": 16.439550532222107,
+        "mask_file": "model-masks/model-u1-t160-v40-gaussian-box.bin",
+        "mask_sha256": "db5e5e65156a96fff4bf15adaa508a61460e36fa66c59fe0ef8cfc71bc2b5886"
+      },
+      "ellipsoid": {
+        "covered": 65393,
+        "coverage": 0.9978179931640625,
+        "wilson95": [
+          0.9974303941333463,
+          0.9981472354066517
+        ],
+        "common_width": 15.387193158131435,
+        "mask_file": "model-masks/model-u1-t160-v40-gaussian-ellipsoid.bin",
+        "mask_sha256": "acde237d32177d1c425b0632f823f6cc203772cd8b229ebb8048b61ff52a217b"
+      },
+      "calibrated": {
+        "covered": 63474,
+        "coverage": 0.968536376953125,
+        "wilson95": [
+          0.9671721672735248,
+          0.9698456623864041
+        ],
+        "common_width": 12.672386456980773,
+        "mask_file": "model-masks/model-u1-t160-v40-gaussian-calibrated.bin",
+        "mask_sha256": "20b10ac7616037d71c8a12b63ffe45d6a8117a5263bce7fe981c493a04e3c586"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 233,
+      "loss": 209
+    }
+  },
+  {
+    "id": "model-u1-t160-v40-student-t3-shift",
+    "scenario": "model-u1-t160-v40",
+    "family": "student-t3-shift",
+    "users": 1,
+    "horizon": 0.16,
+    "velocity": 40.0,
+    "seed": 20265216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.0876343243617312,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -3.004990884914827,
+          9.660064594633276
+        ]
+      ],
+      "box": [
+        [
+          -5.019775266111053,
+          11.419775266111053
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.493596579065716,
+          10.893596579065719
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.136193228490386,
+          9.536193228490387
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63379,
+        "coverage": 0.9670867919921875,
+        "wilson95": [
+          0.9656932583377448,
+          0.9684255713281215
+        ],
+        "common_width": 12.665055479548103,
+        "mask_file": "model-masks/model-u1-t160-v40-student-t3-shift-source.bin",
+        "mask_sha256": "28c21cf0b6c32c8809a9e9ea273d5bcad1a2a56044f00f7c57d73ffc698e0c68"
+      },
+      "box": {
+        "covered": 64941,
+        "coverage": 0.9909210205078125,
+        "wilson95": [
+          0.9901655146374632,
+          0.991618978088678
+        ],
+        "common_width": 16.439550532222107,
+        "mask_file": "model-masks/model-u1-t160-v40-student-t3-shift-box.bin",
+        "mask_sha256": "35821269d9f317d51d03dca7fafcb758861727c90917a17abc10f8a327cccc5c"
+      },
+      "ellipsoid": {
+        "covered": 64730,
+        "coverage": 0.987701416015625,
+        "wilson95": [
+          0.9868285537661513,
+          0.9885171073942295
+        ],
+        "common_width": 15.387193158131435,
+        "mask_file": "model-masks/model-u1-t160-v40-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "6ccbc734331db2f6709234434188a92d11a442a0ae3793b890d459c4b8ef530a"
+      },
+      "calibrated": {
+        "covered": 63371,
+        "coverage": 0.9669647216796875,
+        "wilson95": [
+          0.9655687515945441,
+          0.9683059517560324
+        ],
+        "common_width": 12.672386456980773,
+        "mask_file": "model-masks/model-u1-t160-v40-student-t3-shift-calibrated.bin",
+        "mask_sha256": "874539491699c6897be52028a58f1915f3e6c665bcc0231e0ba9b33d25a8f352"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 113,
+      "loss": 121
+    }
+  },
+  {
+    "id": "model-u1-t160-v80-gaussian",
+    "scenario": "model-u1-t160-v80",
+    "family": "gaussian",
+    "users": 1,
+    "horizon": 0.16,
+    "velocity": 80.0,
+    "seed": 20266216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.0979245825162316,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -2.940990884914828,
+          16.06006459463328
+        ]
+      ],
+      "box": [
+        [
+          -5.019775266111053,
+          17.81977526611105
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.493596579065716,
+          17.293596579065717
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.151651988469066,
+          15.951651988469067
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63316,
+        "coverage": 0.96612548828125,
+        "wilson95": [
+          0.9647129014801713,
+          0.9674834334527901
+        ],
+        "common_width": 19.001055479548107,
+        "mask_file": "model-masks/model-u1-t160-v80-gaussian-source.bin",
+        "mask_sha256": "ff2b0ea17f5f7b1b929181315622d306c323428619d47e7f8b531fba1cf35054"
+      },
+      "box": {
+        "covered": 65493,
+        "coverage": 0.9993438720703125,
+        "wilson95": [
+          0.9991163904169136,
+          0.9995128180642032
+        ],
+        "common_width": 22.839550532222106,
+        "mask_file": "model-masks/model-u1-t160-v80-gaussian-box.bin",
+        "mask_sha256": "202f621b98211d74ccd659b1294a3af7bd30218367676e902226afdb357d58fe"
+      },
+      "ellipsoid": {
+        "covered": 65376,
+        "coverage": 0.99755859375,
+        "wilson95": [
+          0.9971504869778315,
+          0.9979083741421765
+        ],
+        "common_width": 21.787193158131434,
+        "mask_file": "model-masks/model-u1-t160-v80-gaussian-ellipsoid.bin",
+        "mask_sha256": "3b5321cd188508592bc3e66977d45f5a0fe49490e03e01223574e150424f4d20"
+      },
+      "calibrated": {
+        "covered": 63494,
+        "coverage": 0.968841552734375,
+        "wilson95": [
+          0.9674836111485684,
+          0.9701445342995844
+        ],
+        "common_width": 19.103303976938133,
+        "mask_file": "model-masks/model-u1-t160-v80-gaussian-calibrated.bin",
+        "mask_sha256": "cbca1af7ecaea31208e90d29de40aeeb2b7a59b88c0de43df68007fc16c7f0a9"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 361,
+      "loss": 183
+    }
+  },
+  {
+    "id": "model-u1-t160-v80-student-t3-shift",
+    "scenario": "model-u1-t160-v80",
+    "family": "student-t3-shift",
+    "users": 1,
+    "horizon": 0.16,
+    "velocity": 80.0,
+    "seed": 20266216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.0979245825162316,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -2.940990884914828,
+          16.06006459463328
+        ]
+      ],
+      "box": [
+        [
+          -5.019775266111053,
+          17.81977526611105
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -4.493596579065716,
+          17.293596579065717
+        ]
+      ],
+      "calibrated": [
+        [
+          -3.151651988469066,
+          15.951651988469067
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 63198,
+        "coverage": 0.964324951171875,
+        "wilson95": [
+          0.9628774717041702,
+          0.965718000078271
+        ],
+        "common_width": 19.001055479548107,
+        "mask_file": "model-masks/model-u1-t160-v80-student-t3-shift-source.bin",
+        "mask_sha256": "4fb8a23e90e834fe1b1c4ac8ce360574dd6a4d532ab33e6edce5820e70f7dec4"
+      },
+      "box": {
+        "covered": 64913,
+        "coverage": 0.9904937744140625,
+        "wilson95": [
+          0.989721577839533,
+          0.991208472783095
+        ],
+        "common_width": 22.839550532222106,
+        "mask_file": "model-masks/model-u1-t160-v80-student-t3-shift-box.bin",
+        "mask_sha256": "26e116419abea390ffe515c68ada027546249dda81d5ce5b088a344eb65320fc"
+      },
+      "ellipsoid": {
+        "covered": 64708,
+        "coverage": 0.98736572265625,
+        "wilson95": [
+          0.9864815942216555,
+          0.988192719571679
+        ],
+        "common_width": 21.787193158131434,
+        "mask_file": "model-masks/model-u1-t160-v80-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "3c06b8ca265f1fdf815adde6998f125a50ed362def5aba539e21417b234f9f9e"
+      },
+      "calibrated": {
+        "covered": 63286,
+        "coverage": 0.965667724609375,
+        "wilson95": [
+          0.9642461705856057,
+          0.9670346906650199
+        ],
+        "common_width": 19.103303976938133,
+        "mask_file": "model-masks/model-u1-t160-v80-student-t3-shift-calibrated.bin",
+        "mask_sha256": "41c54ffe4e9b2e8cc1528668fa3b31befa186cce16369727f799f80974c1dfa8"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 173,
+      "loss": 85
+    }
+  },
+  {
+    "id": "model-u3-t20-v0-gaussian",
+    "scenario": "model-u3-t20-v0",
+    "family": "gaussian",
+    "users": 3,
+    "horizon": 0.02,
+    "velocity": 0.0,
+    "seed": 20267216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.5859485358335146,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.07203883514128,
+          -36.92796116485872
+        ],
+        [
+          -3.0720388351412793,
+          3.0720388351412793
+        ],
+        [
+          36.92796116485872,
+          43.07203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.337949872420275,
+          -35.662050127579725
+        ],
+        [
+          -4.337949872420277,
+          4.337949872420277
+        ],
+        [
+          35.662050127579725,
+          44.337949872420275
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -44.76813540036172,
+          -35.23186459963828
+        ],
+        [
+          -4.7681354003617225,
+          4.7681354003617225
+        ],
+        [
+          35.23186459963828,
+          44.76813540036172
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.66073893042168,
+          -36.33926106957832
+        ],
+        [
+          -3.660738930421682,
+          3.660738930421682
+        ],
+        [
+          36.33926106957832,
+          43.66073893042168
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 59586,
+        "coverage": 0.909210205078125,
+        "wilson95": [
+          0.9069864775231299,
+          0.9113859629061013
+        ],
+        "common_width": 6.144077670282556,
+        "mask_file": "model-masks/model-u3-t20-v0-gaussian-source.bin",
+        "mask_sha256": "fcecbca13c6a642b2b185fc97802b2200319273f18eb1800a5876c4b123c7a34"
+      },
+      "box": {
+        "covered": 65088,
+        "coverage": 0.9931640625,
+        "wilson95": [
+          0.992503675720763,
+          0.9937666380488228
+        ],
+        "common_width": 8.67589974484055,
+        "mask_file": "model-masks/model-u3-t20-v0-gaussian-box.bin",
+        "mask_sha256": "244a4b85fb0b76253c95d9a9171aff55ba08b5865646bf9508dad51468b29f26"
+      },
+      "ellipsoid": {
+        "covered": 65370,
+        "coverage": 0.997467041015625,
+        "wilson95": [
+          0.9970519591399151,
+          0.9978238072436257
+        ],
+        "common_width": 9.536270800723443,
+        "mask_file": "model-masks/model-u3-t20-v0-gaussian-ellipsoid.bin",
+        "mask_sha256": "18f2512a448f3e784ab10dfe4a3ece5c1171a74c3f914f70d6d7bcab04116499"
+      },
+      "calibrated": {
+        "covered": 63524,
+        "coverage": 0.96929931640625,
+        "wilson95": [
+          0.9679508407933646,
+          0.9705927783371238
+        ],
+        "common_width": 7.321477860843359,
+        "mask_file": "model-masks/model-u3-t20-v0-gaussian-calibrated.bin",
+        "mask_sha256": "63f41a3433bb461c5904daa62f518833cd4e86dc590c747cefd088ca4981c03d"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 3938,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t20-v0-student-t3-shift",
+    "scenario": "model-u3-t20-v0",
+    "family": "student-t3-shift",
+    "users": 3,
+    "horizon": 0.02,
+    "velocity": 0.0,
+    "seed": 20267216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.5859485358335146,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.07203883514128,
+          -36.92796116485872
+        ],
+        [
+          -3.0720388351412793,
+          3.0720388351412793
+        ],
+        [
+          36.92796116485872,
+          43.07203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.337949872420275,
+          -35.662050127579725
+        ],
+        [
+          -4.337949872420277,
+          4.337949872420277
+        ],
+        [
+          35.662050127579725,
+          44.337949872420275
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -44.76813540036172,
+          -35.23186459963828
+        ],
+        [
+          -4.7681354003617225,
+          4.7681354003617225
+        ],
+        [
+          35.23186459963828,
+          44.76813540036172
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.66073893042168,
+          -36.33926106957832
+        ],
+        [
+          -3.660738930421682,
+          3.660738930421682
+        ],
+        [
+          36.33926106957832,
+          43.66073893042168
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 59200,
+        "coverage": 0.9033203125,
+        "wilson95": [
+          0.9010340737581605,
+          0.9055592719583524
+        ],
+        "common_width": 6.144077670282556,
+        "mask_file": "model-masks/model-u3-t20-v0-student-t3-shift-source.bin",
+        "mask_sha256": "5ff0e077ca25d933ef9941a5a8aa83b92c7d981c0e55571004a584ff2a1e10be"
+      },
+      "box": {
+        "covered": 62956,
+        "coverage": 0.96063232421875,
+        "wilson95": [
+          0.9591162547987239,
+          0.9620943959462099
+        ],
+        "common_width": 8.67589974484055,
+        "mask_file": "model-masks/model-u3-t20-v0-student-t3-shift-box.bin",
+        "mask_sha256": "cfe7174d544f1d7aeaa216c8be44590944563025a549212fcecb23b413201967"
+      },
+      "ellipsoid": {
+        "covered": 63554,
+        "coverage": 0.969757080078125,
+        "wilson95": [
+          0.9684181485164285,
+          0.9710409442963954
+        ],
+        "common_width": 9.536270800723443,
+        "mask_file": "model-masks/model-u3-t20-v0-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "ed4bfe2c924a1bc2b77b28df07e2f4eebe8cc485f9e9045b26515249c1907943"
+      },
+      "calibrated": {
+        "covered": 61492,
+        "coverage": 0.93829345703125,
+        "wilson95": [
+          0.9364254156758998,
+          0.9401101193710553
+        ],
+        "common_width": 7.321477860843359,
+        "mask_file": "model-masks/model-u3-t20-v0-student-t3-shift-calibrated.bin",
+        "mask_sha256": "aea92009bd63fc7c24346b41c161a0900e505de4eeb841500256210a8ccb3122"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 2292,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t20-v40-gaussian",
+    "scenario": "model-u3-t20-v40",
+    "family": "gaussian",
+    "users": 3,
+    "horizon": 0.02,
+    "velocity": 40.0,
+    "seed": 20268216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.6121178403578496,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.06097155045255,
+          -36.12796116485872
+        ],
+        [
+          -3.060971550452546,
+          3.8720388351412796
+        ],
+        [
+          36.93902844954745,
+          43.87203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.33794987242028,
+          -34.86205012757972
+        ],
+        [
+          -4.3379498724202765,
+          5.137949872420277
+        ],
+        [
+          35.66205012757972,
+          45.13794987242028
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -44.76813540036172,
+          -34.43186459963828
+        ],
+        [
+          -4.768135400361722,
+          5.568135400361722
+        ],
+        [
+          35.23186459963828,
+          45.56813540036172
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.697784908145834,
+          -35.50221509185417
+        ],
+        [
+          -3.697784908145835,
+          4.497784908145835
+        ],
+        [
+          36.302215091854166,
+          44.49778490814583
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 59784,
+        "coverage": 0.9122314453125,
+        "wilson95": [
+          0.9100408546561807,
+          0.9143737120764657
+        ],
+        "common_width": 6.933010385593832,
+        "mask_file": "model-masks/model-u3-t20-v40-gaussian-source.bin",
+        "mask_sha256": "81011cf282d6c4a00dc0aee5127ef74333668bc24ee1c6c8f32cbc6014a75b47"
+      },
+      "box": {
+        "covered": 65114,
+        "coverage": 0.993560791015625,
+        "wilson95": [
+          0.9929188162952658,
+          0.994144907999011
+        ],
+        "common_width": 9.47589974484056,
+        "mask_file": "model-masks/model-u3-t20-v40-gaussian-box.bin",
+        "mask_sha256": "5da6d0f9763830fd343a5f7f3d8ec8bd22eb8177bd90587e5252693f32fe6409"
+      },
+      "ellipsoid": {
+        "covered": 65396,
+        "coverage": 0.99786376953125,
+        "wilson95": [
+          0.9974799139205238,
+          0.9981892629877079
+        ],
+        "common_width": 10.33627080072344,
+        "mask_file": "model-masks/model-u3-t20-v40-gaussian-ellipsoid.bin",
+        "mask_sha256": "bb497a8d777ec2c101338d3bbb269b42f8c24afe73fd8cb8ff0fc251430e54a2"
+      },
+      "calibrated": {
+        "covered": 63828,
+        "coverage": 0.97393798828125,
+        "wilson95": [
+          0.9726901595874642,
+          0.9751302595240252
+        ],
+        "common_width": 8.195569816291666,
+        "mask_file": "model-masks/model-u3-t20-v40-gaussian-calibrated.bin",
+        "mask_sha256": "d1dca9b4f85c800db1354fae5db27864171b00da901521c91351e30d7a651c35"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 4044,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t20-v40-student-t3-shift",
+    "scenario": "model-u3-t20-v40",
+    "family": "student-t3-shift",
+    "users": 3,
+    "horizon": 0.02,
+    "velocity": 40.0,
+    "seed": 20268216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.6121178403578496,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.06097155045255,
+          -36.12796116485872
+        ],
+        [
+          -3.060971550452546,
+          3.8720388351412796
+        ],
+        [
+          36.93902844954745,
+          43.87203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.33794987242028,
+          -34.86205012757972
+        ],
+        [
+          -4.3379498724202765,
+          5.137949872420277
+        ],
+        [
+          35.66205012757972,
+          45.13794987242028
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -44.76813540036172,
+          -34.43186459963828
+        ],
+        [
+          -4.768135400361722,
+          5.568135400361722
+        ],
+        [
+          35.23186459963828,
+          45.56813540036172
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.697784908145834,
+          -35.50221509185417
+        ],
+        [
+          -3.697784908145835,
+          4.497784908145835
+        ],
+        [
+          36.302215091854166,
+          44.49778490814583
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 59184,
+        "coverage": 0.903076171875,
+        "wilson95": [
+          0.9007873990176067,
+          0.9053176940683272
+        ],
+        "common_width": 6.933010385593832,
+        "mask_file": "model-masks/model-u3-t20-v40-student-t3-shift-source.bin",
+        "mask_sha256": "ad32f3961998c7f6355f12c76b2a8d18675a30d9773d8f4dd8719711cefccde6"
+      },
+      "box": {
+        "covered": 62993,
+        "coverage": 0.9611968994140625,
+        "wilson95": [
+          0.9596910745494774,
+          0.9626486604036703
+        ],
+        "common_width": 9.47589974484056,
+        "mask_file": "model-masks/model-u3-t20-v40-student-t3-shift-box.bin",
+        "mask_sha256": "57d8fc7fdbfe616a0b81d624bb72447d33f0cd9619b47480732c7b68a4d94b55"
+      },
+      "ellipsoid": {
+        "covered": 63575,
+        "coverage": 0.9700775146484375,
+        "wilson95": [
+          0.9687453112987504,
+          0.9713546130917085
+        ],
+        "common_width": 10.33627080072344,
+        "mask_file": "model-masks/model-u3-t20-v40-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "2a96e4ed36ceb1a2ca76b09a3e7855f1d9281dbb2d2f60c48f3b213031bdefb0"
+      },
+      "calibrated": {
+        "covered": 61649,
+        "coverage": 0.9406890869140625,
+        "wilson95": [
+          0.9388547089339287,
+          0.9424718050505827
+        ],
+        "common_width": 8.195569816291666,
+        "mask_file": "model-masks/model-u3-t20-v40-student-t3-shift-calibrated.bin",
+        "mask_sha256": "d764d39d06ab190bdb5a7624ae8809600368f5d379ebe16c59c9ed739c1a3028"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 2465,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t20-v80-gaussian",
+    "scenario": "model-u3-t20-v80",
+    "family": "gaussian",
+    "users": 3,
+    "horizon": 0.02,
+    "velocity": 80.0,
+    "seed": 20269216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.569822011503003,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.052971550452554,
+          -35.32796116485872
+        ],
+        [
+          -3.0529715504525465,
+          4.672038835141279
+        ],
+        [
+          36.947028449547446,
+          44.67203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.33794987242028,
+          -34.062050127579724
+        ],
+        [
+          -4.3379498724202765,
+          5.937949872420278
+        ],
+        [
+          35.66205012757972,
+          45.937949872420276
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -44.76813540036173,
+          -33.63186459963828
+        ],
+        [
+          -4.768135400361722,
+          6.368135400361723
+        ],
+        [
+          35.23186459963827,
+          46.36813540036172
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.63790978490272,
+          -34.76209021509729
+        ],
+        [
+          -3.6379097849027184,
+          5.237909784902718
+        ],
+        [
+          36.36209021509728,
+          45.23790978490271
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 59656,
+        "coverage": 0.9102783203125,
+        "wilson95": [
+          0.908066221919039,
+          0.9124423237689754
+        ],
+        "common_width": 7.7250103855938335,
+        "mask_file": "model-masks/model-u3-t20-v80-gaussian-source.bin",
+        "mask_sha256": "db3d111b8203aac11b7aa52b8adbd5c5cc2f07f348e92f1df62f5554369dddf0"
+      },
+      "box": {
+        "covered": 65133,
+        "coverage": 0.9938507080078125,
+        "wilson95": [
+          0.9932225565621442,
+          0.9944209677309452
+        ],
+        "common_width": 10.275899744840558,
+        "mask_file": "model-masks/model-u3-t20-v80-gaussian-box.bin",
+        "mask_sha256": "aa6ace72f75b1e1354c54fbf7b9c66838bda555060f1ebbcf7fd2634b1751607"
+      },
+      "ellipsoid": {
+        "covered": 65402,
+        "coverage": 0.997955322265625,
+        "wilson95": [
+          0.9975790758392127,
+          0.9982731958054862
+        ],
+        "common_width": 11.136270800723452,
+        "mask_file": "model-masks/model-u3-t20-v80-gaussian-ellipsoid.bin",
+        "mask_sha256": "91198225ecf913b00092e79173b19d311e8c692ffcaa0eb39ff37dac85691da4"
+      },
+      "calibrated": {
+        "covered": 63568,
+        "coverage": 0.969970703125,
+        "wilson95": [
+          0.9686362526561291,
+          0.9712500612084515
+        ],
+        "common_width": 8.87581956980543,
+        "mask_file": "model-masks/model-u3-t20-v80-gaussian-calibrated.bin",
+        "mask_sha256": "932deb1e399bd1987307925a6f83df9c914aeefcdff1eeaeeaabeffd822e7e0d"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 3912,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t20-v80-student-t3-shift",
+    "scenario": "model-u3-t20-v80",
+    "family": "student-t3-shift",
+    "users": 3,
+    "horizon": 0.02,
+    "velocity": 80.0,
+    "seed": 20269216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.569822011503003,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.052971550452554,
+          -35.32796116485872
+        ],
+        [
+          -3.0529715504525465,
+          4.672038835141279
+        ],
+        [
+          36.947028449547446,
+          44.67203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.33794987242028,
+          -34.062050127579724
+        ],
+        [
+          -4.3379498724202765,
+          5.937949872420278
+        ],
+        [
+          35.66205012757972,
+          45.937949872420276
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -44.76813540036173,
+          -33.63186459963828
+        ],
+        [
+          -4.768135400361722,
+          6.368135400361723
+        ],
+        [
+          35.23186459963827,
+          46.36813540036172
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.63790978490272,
+          -34.76209021509729
+        ],
+        [
+          -3.6379097849027184,
+          5.237909784902718
+        ],
+        [
+          36.36209021509728,
+          45.23790978490271
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 59197,
+        "coverage": 0.9032745361328125,
+        "wilson95": [
+          0.9009878219081301,
+          0.9055139764401491
+        ],
+        "common_width": 7.7250103855938335,
+        "mask_file": "model-masks/model-u3-t20-v80-student-t3-shift-source.bin",
+        "mask_sha256": "435ad496b6acd7ec85fe26d540dda9cd3e5915a1596465656b883c2a7c939978"
+      },
+      "box": {
+        "covered": 62938,
+        "coverage": 0.960357666015625,
+        "wilson95": [
+          0.9588366428425374,
+          0.9618247236929949
+        ],
+        "common_width": 10.275899744840558,
+        "mask_file": "model-masks/model-u3-t20-v80-student-t3-shift-box.bin",
+        "mask_sha256": "2a8127bed2de5734409b7054179b0fbf6eea0a9ce3cd58a926cb0599743f4d98"
+      },
+      "ellipsoid": {
+        "covered": 63550,
+        "coverage": 0.969696044921875,
+        "wilson95": [
+          0.9683558362475756,
+          0.9709811934076037
+        ],
+        "common_width": 11.136270800723452,
+        "mask_file": "model-masks/model-u3-t20-v80-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "18d9852974476c175845218a78d9de694cd1bbd3fd8e2531d5a6193c4279dc0b"
+      },
+      "calibrated": {
+        "covered": 61485,
+        "coverage": 0.9381866455078125,
+        "wilson95": [
+          0.9363171219174273,
+          0.9400048026036494
+        ],
+        "common_width": 8.87581956980543,
+        "mask_file": "model-masks/model-u3-t20-v80-student-t3-shift-calibrated.bin",
+        "mask_sha256": "7dbbf3d3f1592a5b5f2a47ce847e07eaa89a43e595fbc4d831f3a48fb5518525"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 2288,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t160-v0-gaussian",
+    "scenario": "model-u3-t160-v0",
+    "family": "gaussian",
+    "users": 3,
+    "horizon": 0.16,
+    "velocity": 0.0,
+    "seed": 20270216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.6383442254942233,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.26006459463328,
+          -36.73993540536672
+        ],
+        [
+          -3.2600645946332776,
+          3.2600645946332776
+        ],
+        [
+          36.73993540536672,
+          43.26006459463328
+        ]
+      ],
+      "box": [
+        [
+          -45.72011572141804,
+          -34.27988427858196
+        ],
+        [
+          -5.720115721418043,
+          5.720115721418043
+        ],
+        [
+          34.27988427858196,
+          45.72011572141804
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.05997164597105,
+          -34.94002835402895
+        ],
+        [
+          -5.0599716459710535,
+          5.0599716459710535
+        ],
+        [
+          34.94002835402895,
+          45.05997164597105
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.96350893346778,
+          -36.03649106653222
+        ],
+        [
+          -3.96350893346778,
+          3.96350893346778
+        ],
+        [
+          36.03649106653222,
+          43.96350893346778
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 58805,
+        "coverage": 0.8972930908203125,
+        "wilson95": [
+          0.8949455472369962,
+          0.8995940616620975
+        ],
+        "common_width": 6.520129189266555,
+        "mask_file": "model-masks/model-u3-t160-v0-gaussian-source.bin",
+        "mask_sha256": "4898b0eaa425acba675e64f94c903c51adad8bf5b4a07e7393ce88b66d6e08a0"
+      },
+      "box": {
+        "covered": 65507,
+        "coverage": 0.9995574951171875,
+        "wilson95": [
+          0.9993645620479837,
+          0.9996918674848897
+        ],
+        "common_width": 11.44023144283608,
+        "mask_file": "model-masks/model-u3-t160-v0-gaussian-box.bin",
+        "mask_sha256": "bb8fbdda6bb10c0dfb1d29bb47448e132bfdb7851b335bb10c8ec2aa6dd63b62"
+      },
+      "ellipsoid": {
+        "covered": 65364,
+        "coverage": 0.99737548828125,
+        "wilson95": [
+          0.9969535565895912,
+          0.9977391150574825
+        ],
+        "common_width": 10.119943291942107,
+        "mask_file": "model-masks/model-u3-t160-v0-gaussian-ellipsoid.bin",
+        "mask_sha256": "9e616c0ab773723dd8acc9755cd343dd5eb5913a21b6a37104c02c447cc0b33a"
+      },
+      "calibrated": {
+        "covered": 63584,
+        "coverage": 0.97021484375,
+        "wilson95": [
+          0.9688855360399322,
+          0.9714890304552275
+        ],
+        "common_width": 7.927017866935557,
+        "mask_file": "model-masks/model-u3-t160-v0-gaussian-calibrated.bin",
+        "mask_sha256": "8f74ed6b37e328e00b3ab2d9034e9e24db52a9be36d8ca27d04633534d952cde"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 4779,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t160-v0-student-t3-shift",
+    "scenario": "model-u3-t160-v0",
+    "family": "student-t3-shift",
+    "users": 3,
+    "horizon": 0.16,
+    "velocity": 0.0,
+    "seed": 20270216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.6383442254942233,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.26006459463328,
+          -36.73993540536672
+        ],
+        [
+          -3.2600645946332776,
+          3.2600645946332776
+        ],
+        [
+          36.73993540536672,
+          43.26006459463328
+        ]
+      ],
+      "box": [
+        [
+          -45.72011572141804,
+          -34.27988427858196
+        ],
+        [
+          -5.720115721418043,
+          5.720115721418043
+        ],
+        [
+          34.27988427858196,
+          45.72011572141804
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.05997164597105,
+          -34.94002835402895
+        ],
+        [
+          -5.0599716459710535,
+          5.0599716459710535
+        ],
+        [
+          34.94002835402895,
+          45.05997164597105
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.96350893346778,
+          -36.03649106653222
+        ],
+        [
+          -3.96350893346778,
+          3.96350893346778
+        ],
+        [
+          36.03649106653222,
+          43.96350893346778
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 58965,
+        "coverage": 0.8997344970703125,
+        "wilson95": [
+          0.897411475044058,
+          0.9020106601608258
+        ],
+        "common_width": 6.520129189266555,
+        "mask_file": "model-masks/model-u3-t160-v0-student-t3-shift-source.bin",
+        "mask_sha256": "fdce58dd9e69fea9dd14d021fb755179b30e97e77251eb0491a7429876d8cb8a"
+      },
+      "box": {
+        "covered": 64213,
+        "coverage": 0.9798126220703125,
+        "wilson95": [
+          0.9787074016693168,
+          0.9808615963654798
+        ],
+        "common_width": 11.44023144283608,
+        "mask_file": "model-masks/model-u3-t160-v0-student-t3-shift-box.bin",
+        "mask_sha256": "c678483d2bfde67004a2ce0ed3bc5601d5486201121eee51bf3e4aba01c48174"
+      },
+      "ellipsoid": {
+        "covered": 63633,
+        "coverage": 0.9709625244140625,
+        "wilson95": [
+          0.9696491119630216,
+          0.9722207282132861
+        ],
+        "common_width": 10.119943291942107,
+        "mask_file": "model-masks/model-u3-t160-v0-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "c8a1c5745bb56f5fbdc30cae36328663225bbaf6c5ea628a8b884a7e8930e145"
+      },
+      "calibrated": {
+        "covered": 61719,
+        "coverage": 0.9417572021484375,
+        "wilson95": [
+          0.9399380991537837,
+          0.9435245200895109
+        ],
+        "common_width": 7.927017866935557,
+        "mask_file": "model-masks/model-u3-t160-v0-student-t3-shift-calibrated.bin",
+        "mask_sha256": "08fa934a90126e2fe30a54c865c17130e56917efeb06fb3c9b184e45ad9a7ca2"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 2754,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t160-v40-gaussian",
+    "scenario": "model-u3-t160-v40",
+    "family": "gaussian",
+    "users": 3,
+    "horizon": 0.16,
+    "velocity": 40.0,
+    "seed": 20271216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.51079172741253,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.004990884914825,
+          -30.339935405366724
+        ],
+        [
+          -3.004990884914827,
+          9.660064594633276
+        ],
+        [
+          36.995009115085175,
+          49.660064594633276
+        ]
+      ],
+      "box": [
+        [
+          -45.72011572141804,
+          -27.879884278581955
+        ],
+        [
+          -5.7201157214180425,
+          12.120115721418042
+        ],
+        [
+          34.27988427858196,
+          52.120115721418045
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.059971645971046,
+          -28.540028354028944
+        ],
+        [
+          -5.0599716459710535,
+          11.459971645971052
+        ],
+        [
+          34.940028354028954,
+          51.45997164597105
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.77189047036211,
+          -29.82810952963789
+        ],
+        [
+          -3.7718904703621092,
+          10.17189047036211
+        ],
+        [
+          36.22810952963789,
+          50.171890470362115
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 59508,
+        "coverage": 0.90802001953125,
+        "wilson95": [
+          0.9057834421361565,
+          0.9102087667190021
+        ],
+        "common_width": 12.665055479548101,
+        "mask_file": "model-masks/model-u3-t160-v40-gaussian-source.bin",
+        "mask_sha256": "3008c0371d46edc7e40f91d812f70a6ce8adfa07c50f7a84d3d433a129b8053f"
+      },
+      "box": {
+        "covered": 65514,
+        "coverage": 0.999664306640625,
+        "wilson95": [
+          0.9994917477275129,
+          0.9997782923312388
+        ],
+        "common_width": 17.840231442836085,
+        "mask_file": "model-masks/model-u3-t160-v40-gaussian-box.bin",
+        "mask_sha256": "2b7af9dd73265e4dfe6af1569eaeb248c810bb4d301b7ae0247ede91333524b3"
+      },
+      "ellipsoid": {
+        "covered": 65425,
+        "coverage": 0.9983062744140625,
+        "wilson95": [
+          0.9979609052207464,
+          0.9985932295804097
+        ],
+        "common_width": 16.519943291942102,
+        "mask_file": "model-masks/model-u3-t160-v40-gaussian-ellipsoid.bin",
+        "mask_sha256": "263fca251e777c022de0f683661b29121cdc697459da115a6330faea9151f173"
+      },
+      "calibrated": {
+        "covered": 63678,
+        "coverage": 0.971649169921875,
+        "wilson95": [
+          0.970350553929823,
+          0.9728924967699883
+        ],
+        "common_width": 13.94378094072422,
+        "mask_file": "model-masks/model-u3-t160-v40-gaussian-calibrated.bin",
+        "mask_sha256": "0fca26c14f8fd029a8849d3e16c5c4658b0b511b0d1d485232206ad06c0205a2"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 4170,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t160-v40-student-t3-shift",
+    "scenario": "model-u3-t160-v40",
+    "family": "student-t3-shift",
+    "users": 3,
+    "horizon": 0.16,
+    "velocity": 40.0,
+    "seed": 20271216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.51079172741253,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.004990884914825,
+          -30.339935405366724
+        ],
+        [
+          -3.004990884914827,
+          9.660064594633276
+        ],
+        [
+          36.995009115085175,
+          49.660064594633276
+        ]
+      ],
+      "box": [
+        [
+          -45.72011572141804,
+          -27.879884278581955
+        ],
+        [
+          -5.7201157214180425,
+          12.120115721418042
+        ],
+        [
+          34.27988427858196,
+          52.120115721418045
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.059971645971046,
+          -28.540028354028944
+        ],
+        [
+          -5.0599716459710535,
+          11.459971645971052
+        ],
+        [
+          34.940028354028954,
+          51.45997164597105
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.77189047036211,
+          -29.82810952963789
+        ],
+        [
+          -3.7718904703621092,
+          10.17189047036211
+        ],
+        [
+          36.22810952963789,
+          50.171890470362115
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 59125,
+        "coverage": 0.9021759033203125,
+        "wilson95": [
+          0.8998778238629147,
+          0.904426837647759
+        ],
+        "common_width": 12.665055479548101,
+        "mask_file": "model-masks/model-u3-t160-v40-student-t3-shift-source.bin",
+        "mask_sha256": "605f8ff04d9b22ec378a4e7a5c835e6dfe3448ae154a7c47b86f5903ed40a81b"
+      },
+      "box": {
+        "covered": 64297,
+        "coverage": 0.9810943603515625,
+        "wilson95": [
+          0.9800231119104201,
+          0.9821092124349162
+        ],
+        "common_width": 17.840231442836085,
+        "mask_file": "model-masks/model-u3-t160-v40-student-t3-shift-box.bin",
+        "mask_sha256": "52d15ee727190d45eb89694b441dd9a145b5ed6eea52bd972d05e736dbafb6e8"
+      },
+      "ellipsoid": {
+        "covered": 63788,
+        "coverage": 0.97332763671875,
+        "wilson95": [
+          0.972066034909709,
+          0.9745337526253328
+        ],
+        "common_width": 16.519943291942102,
+        "mask_file": "model-masks/model-u3-t160-v40-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "266f7146d55f1a3d81be621ff8c6db53eb1b2d7e02907b28cedfa63ee42b1470"
+      },
+      "calibrated": {
+        "covered": 61550,
+        "coverage": 0.939178466796875,
+        "wilson95": [
+          0.9373227674497316,
+          0.9409826833830722
+        ],
+        "common_width": 13.94378094072422,
+        "mask_file": "model-masks/model-u3-t160-v40-student-t3-shift-calibrated.bin",
+        "mask_sha256": "df9d8ed5830ce79164fc5110bdfa2865ce0322fdaa486be5dbbea732cc0a147c"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 2425,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t160-v80-gaussian",
+    "scenario": "model-u3-t160-v80",
+    "family": "gaussian",
+    "users": 3,
+    "horizon": 0.16,
+    "velocity": 80.0,
+    "seed": 20272216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.5007208952441653,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -42.940990884914825,
+          -23.93993540536672
+        ],
+        [
+          -2.940990884914828,
+          16.06006459463328
+        ],
+        [
+          37.059009115085175,
+          56.060064594633275
+        ]
+      ],
+      "box": [
+        [
+          -45.72011572141804,
+          -21.47988427858195
+        ],
+        [
+          -5.720115721418043,
+          18.520115721418044
+        ],
+        [
+          34.27988427858195,
+          58.520115721418044
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.05997164597105,
+          -22.14002835402895
+        ],
+        [
+          -5.0599716459710535,
+          17.859971645971054
+        ],
+        [
+          34.94002835402895,
+          57.85997164597105
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.75676134775519,
+          -23.443238652244816
+        ],
+        [
+          -3.7567613477551873,
+          16.556761347755188
+        ],
+        [
+          36.24323865224481,
+          56.556761347755184
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 59050,
+        "coverage": 0.901031494140625,
+        "wilson95": [
+          0.8987216695578777,
+          0.9032943077469571
+        ],
+        "common_width": 19.001055479548103,
+        "mask_file": "model-masks/model-u3-t160-v80-gaussian-source.bin",
+        "mask_sha256": "3a104e9be1c7af8ed00dfcc1e51601da1d8ae107a5a6b9ceff8cedf59c33804e"
+      },
+      "box": {
+        "covered": 65511,
+        "coverage": 0.9996185302734375,
+        "wilson95": [
+          0.999436904814968,
+          0.9997415878755502
+        ],
+        "common_width": 24.24023144283609,
+        "mask_file": "model-masks/model-u3-t160-v80-gaussian-box.bin",
+        "mask_sha256": "871b02fca9485fa146dd39e1df8901865b4761a0f5454c62fc2a88417313ca1b"
+      },
+      "ellipsoid": {
+        "covered": 65408,
+        "coverage": 0.998046875,
+        "wilson95": [
+          0.9976784100609384,
+          0.9983569563202275
+        ],
+        "common_width": 22.919943291942104,
+        "mask_file": "model-masks/model-u3-t160-v80-gaussian-ellipsoid.bin",
+        "mask_sha256": "2fb52bf0c5dfb0498d28816c26e279ed068499a9de88bbc191a497362a4bfe55"
+      },
+      "calibrated": {
+        "covered": 63528,
+        "coverage": 0.9693603515625,
+        "wilson95": [
+          0.9680131439416466,
+          0.9706525383464866
+        ],
+        "common_width": 20.313522695510372,
+        "mask_file": "model-masks/model-u3-t160-v80-gaussian-calibrated.bin",
+        "mask_sha256": "e49e1f2e0f5546a4e5dcfff23a7d500d6589c8028b27cf71648b7ffd4c712a6a"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 4478,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u3-t160-v80-student-t3-shift",
+    "scenario": "model-u3-t160-v80",
+    "family": "student-t3-shift",
+    "users": 3,
+    "horizon": 0.16,
+    "velocity": 80.0,
+    "seed": 20272216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.5007208952441653,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -42.940990884914825,
+          -23.93993540536672
+        ],
+        [
+          -2.940990884914828,
+          16.06006459463328
+        ],
+        [
+          37.059009115085175,
+          56.060064594633275
+        ]
+      ],
+      "box": [
+        [
+          -45.72011572141804,
+          -21.47988427858195
+        ],
+        [
+          -5.720115721418043,
+          18.520115721418044
+        ],
+        [
+          34.27988427858195,
+          58.520115721418044
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.05997164597105,
+          -22.14002835402895
+        ],
+        [
+          -5.0599716459710535,
+          17.859971645971054
+        ],
+        [
+          34.94002835402895,
+          57.85997164597105
+        ]
+      ],
+      "calibrated": [
+        [
+          -43.75676134775519,
+          -23.443238652244816
+        ],
+        [
+          -3.7567613477551873,
+          16.556761347755188
+        ],
+        [
+          36.24323865224481,
+          56.556761347755184
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 59020,
+        "coverage": 0.90057373046875,
+        "wilson95": [
+          0.898259234269523,
+          0.9028412693529759
+        ],
+        "common_width": 19.001055479548103,
+        "mask_file": "model-masks/model-u3-t160-v80-student-t3-shift-source.bin",
+        "mask_sha256": "9c80bc33a081c06bce8da0853237ca6cfa0b691c6270d1e1490763e95eb3db3e"
+      },
+      "box": {
+        "covered": 64347,
+        "coverage": 0.9818572998046875,
+        "wilson95": [
+          0.9808068557290592,
+          0.9828512580868365
+        ],
+        "common_width": 24.24023144283609,
+        "mask_file": "model-masks/model-u3-t160-v80-student-t3-shift-box.bin",
+        "mask_sha256": "9ee6dba466a3446cc072b92e5275200ee49587b6216a4912600e08b25a19340c"
+      },
+      "ellipsoid": {
+        "covered": 63866,
+        "coverage": 0.974517822265625,
+        "wilson95": [
+          0.9732832411383968,
+          0.9756967779707176
+        ],
+        "common_width": 22.919943291942104,
+        "mask_file": "model-masks/model-u3-t160-v80-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "f292f77c6292600b2bd2ebcfda7ff3be6356a0ba0e967079e5824b9084863fe6"
+      },
+      "calibrated": {
+        "covered": 61634,
+        "coverage": 0.940460205078125,
+        "wilson95": [
+          0.9386225755802892,
+          0.9422462015630545
+        ],
+        "common_width": 20.313522695510372,
+        "mask_file": "model-masks/model-u3-t160-v80-student-t3-shift-calibrated.bin",
+        "mask_sha256": "94c5b93cb00d8d7b2e4419f281a6538793338203043ff3b8bb268b58bed0d160"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 2614,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t20-v0-gaussian",
+    "scenario": "model-u8-t20-v0",
+    "family": "gaussian",
+    "users": 8,
+    "horizon": 0.02,
+    "velocity": 0.0,
+    "seed": 20273216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.899138858900341,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.07203883514128,
+          -36.92796116485872
+        ],
+        [
+          -31.643467406569847,
+          -25.49938973628729
+        ],
+        [
+          -20.214895977998424,
+          -14.070818307715863
+        ],
+        [
+          -8.786324549426995,
+          -2.6422468791444356
+        ],
+        [
+          2.6422468791444356,
+          8.786324549426995
+        ],
+        [
+          14.070818307715866,
+          20.214895977998424
+        ],
+        [
+          25.49938973628729,
+          31.643467406569847
+        ],
+        [
+          36.92796116485872,
+          43.07203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.76952653735134,
+          -35.23047346264866
+        ],
+        [
+          -33.34095510877991,
+          -23.80190203407723
+        ],
+        [
+          -21.91238368020848,
+          -12.373330605505803
+        ],
+        [
+          -10.483812251637055,
+          -0.9447591769343759
+        ],
+        [
+          0.9447591769343759,
+          10.483812251637055
+        ],
+        [
+          12.373330605505807,
+          21.912383680208485
+        ],
+        [
+          23.80190203407723,
+          33.34095510877991
+        ],
+        [
+          35.23047346264866,
+          44.76952653735134
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.1925792179336,
+          -34.8074207820664
+        ],
+        [
+          -33.76400778936217,
+          -23.37884935349497
+        ],
+        [
+          -22.33543636079074,
+          -11.950277924923544
+        ],
+        [
+          -10.906864932219314,
+          -0.5217064963521167
+        ],
+        [
+          0.5217064963521167,
+          10.906864932219314
+        ],
+        [
+          11.950277924923547,
+          22.335436360790744
+        ],
+        [
+          23.37884935349497,
+          33.76400778936217
+        ],
+        [
+          34.8074207820664,
+          45.1925792179336
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.10409965179525,
+          -35.89590034820475
+        ],
+        [
+          -32.67552822322382,
+          -24.467328919633317
+        ],
+        [
+          -21.246956794652395,
+          -13.03875749106189
+        ],
+        [
+          -9.818385366080967,
+          -1.6101860624904631
+        ],
+        [
+          1.6101860624904631,
+          9.818385366080967
+        ],
+        [
+          13.038757491061894,
+          21.246956794652398
+        ],
+        [
+          24.467328919633317,
+          32.67552822322382
+        ],
+        [
+          35.89590034820475,
+          44.10409965179525
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 50824,
+        "coverage": 0.7755126953125,
+        "wilson95": [
+          0.7723021321037483,
+          0.7786909615046566
+        ],
+        "common_width": 6.144077670282556,
+        "mask_file": "model-masks/model-u8-t20-v0-gaussian-source.bin",
+        "mask_sha256": "0864c8c3af0492123c1cd13297286efa51191f6040ea07d1c20cfc37eab5057f"
+      },
+      "box": {
+        "covered": 65080,
+        "coverage": 0.9930419921875,
+        "wilson95": [
+          0.9923760503938404,
+          0.993650137060456
+        ],
+        "common_width": 9.539053074702679,
+        "mask_file": "model-masks/model-u8-t20-v0-gaussian-box.bin",
+        "mask_sha256": "a2b7e912118de28dc5d713b05fb696b725968ba792cc68a2f2436c037fe0a4d2"
+      },
+      "ellipsoid": {
+        "covered": 65394,
+        "coverage": 0.997833251953125,
+        "wilson95": [
+          0.9974468963253371,
+          0.9981612490040721
+        ],
+        "common_width": 10.385158435867197,
+        "mask_file": "model-masks/model-u8-t20-v0-gaussian-ellipsoid.bin",
+        "mask_sha256": "b58b462a04f62b5a415ef1ddfa59f9d0e194399843025b8e598498d144f77c8f"
+      },
+      "calibrated": {
+        "covered": 63423,
+        "coverage": 0.9677581787109375,
+        "wilson95": [
+          0.9663781358720094,
+          0.9690833885279491
+        ],
+        "common_width": 8.208199303590504,
+        "mask_file": "model-masks/model-u8-t20-v0-gaussian-calibrated.bin",
+        "mask_sha256": "13ee2206aaabf642828b303d7dae137d38932c24a6f26b34f8e1cc4f09fe1063"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 12599,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t20-v0-student-t3-shift",
+    "scenario": "model-u8-t20-v0",
+    "family": "student-t3-shift",
+    "users": 8,
+    "horizon": 0.02,
+    "velocity": 0.0,
+    "seed": 20273216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.899138858900341,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.07203883514128,
+          -36.92796116485872
+        ],
+        [
+          -31.643467406569847,
+          -25.49938973628729
+        ],
+        [
+          -20.214895977998424,
+          -14.070818307715863
+        ],
+        [
+          -8.786324549426995,
+          -2.6422468791444356
+        ],
+        [
+          2.6422468791444356,
+          8.786324549426995
+        ],
+        [
+          14.070818307715866,
+          20.214895977998424
+        ],
+        [
+          25.49938973628729,
+          31.643467406569847
+        ],
+        [
+          36.92796116485872,
+          43.07203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.76952653735134,
+          -35.23047346264866
+        ],
+        [
+          -33.34095510877991,
+          -23.80190203407723
+        ],
+        [
+          -21.91238368020848,
+          -12.373330605505803
+        ],
+        [
+          -10.483812251637055,
+          -0.9447591769343759
+        ],
+        [
+          0.9447591769343759,
+          10.483812251637055
+        ],
+        [
+          12.373330605505807,
+          21.912383680208485
+        ],
+        [
+          23.80190203407723,
+          33.34095510877991
+        ],
+        [
+          35.23047346264866,
+          44.76952653735134
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.1925792179336,
+          -34.8074207820664
+        ],
+        [
+          -33.76400778936217,
+          -23.37884935349497
+        ],
+        [
+          -22.33543636079074,
+          -11.950277924923544
+        ],
+        [
+          -10.906864932219314,
+          -0.5217064963521167
+        ],
+        [
+          0.5217064963521167,
+          10.906864932219314
+        ],
+        [
+          11.950277924923547,
+          22.335436360790744
+        ],
+        [
+          23.37884935349497,
+          33.76400778936217
+        ],
+        [
+          34.8074207820664,
+          45.1925792179336
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.10409965179525,
+          -35.89590034820475
+        ],
+        [
+          -32.67552822322382,
+          -24.467328919633317
+        ],
+        [
+          -21.246956794652395,
+          -13.03875749106189
+        ],
+        [
+          -9.818385366080967,
+          -1.6101860624904631
+        ],
+        [
+          1.6101860624904631,
+          9.818385366080967
+        ],
+        [
+          13.038757491061894,
+          21.246956794652398
+        ],
+        [
+          24.467328919633317,
+          32.67552822322382
+        ],
+        [
+          35.89590034820475,
+          44.10409965179525
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 49921,
+        "coverage": 0.7617340087890625,
+        "wilson95": [
+          0.758457051324432,
+          0.7649802844456703
+        ],
+        "common_width": 6.144077670282556,
+        "mask_file": "model-masks/model-u8-t20-v0-student-t3-shift-source.bin",
+        "mask_sha256": "2c79ab6b67c4439574cc4b0e2ebaae41b91fbdcb36fb9a4c873b8cbdbd2ec83c"
+      },
+      "box": {
+        "covered": 60327,
+        "coverage": 0.9205169677734375,
+        "wilson95": [
+          0.9184213241465684,
+          0.9225633162363529
+        ],
+        "common_width": 9.539053074702679,
+        "mask_file": "model-masks/model-u8-t20-v0-student-t3-shift-box.bin",
+        "mask_sha256": "6794a33122d0cdba7bb9c4321886b5ee84b0da0d345ba688e422131c17eec6a5"
+      },
+      "ellipsoid": {
+        "covered": 61392,
+        "coverage": 0.936767578125,
+        "wilson95": [
+          0.9348785088604805,
+          0.9386054472453558
+        ],
+        "common_width": 10.385158435867197,
+        "mask_file": "model-masks/model-u8-t20-v0-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "a4de9d9b23a86f52bf520fd7670107029cdbea88596c82261790f6bd7c7d8f61"
+      },
+      "calibrated": {
+        "covered": 57759,
+        "coverage": 0.8813323974609375,
+        "wilson95": [
+          0.8788340556834057,
+          0.8837860374915857
+        ],
+        "common_width": 8.208199303590504,
+        "mask_file": "model-masks/model-u8-t20-v0-student-t3-shift-calibrated.bin",
+        "mask_sha256": "6897e6645b613cb202662c323010ff72c2030cc8ae3623fc0bd6db3be6ad92b1"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 7838,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t20-v40-gaussian",
+    "scenario": "model-u8-t20-v40",
+    "family": "gaussian",
+    "users": 8,
+    "horizon": 0.02,
+    "velocity": 40.0,
+    "seed": 20274216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.903233353240228,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.06097155045255,
+          -36.12796116485872
+        ],
+        [
+          -31.63240012188112,
+          -24.699389736287287
+        ],
+        [
+          -20.20382869330969,
+          -13.270818307715862
+        ],
+        [
+          -8.775257264738263,
+          -1.8422468791444349
+        ],
+        [
+          2.6533141638331674,
+          9.586324549426996
+        ],
+        [
+          14.081885592404598,
+          21.014895977998428
+        ],
+        [
+          25.51045702097602,
+          32.44346740656985
+        ],
+        [
+          36.93902844954745,
+          43.87203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.76952653735134,
+          -34.43047346264866
+        ],
+        [
+          -33.34095510877991,
+          -23.001902034077233
+        ],
+        [
+          -21.912383680208478,
+          -11.573330605505802
+        ],
+        [
+          -10.483812251637053,
+          -0.144759176934377
+        ],
+        [
+          0.9447591769343768,
+          11.283812251637052
+        ],
+        [
+          12.373330605505807,
+          22.712383680208482
+        ],
+        [
+          23.80190203407723,
+          34.140955108779906
+        ],
+        [
+          35.23047346264866,
+          45.56952653735134
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.1925792179336,
+          -34.007420782066404
+        ],
+        [
+          -33.76400778936217,
+          -22.578849353494974
+        ],
+        [
+          -22.335436360790737,
+          -11.150277924923543
+        ],
+        [
+          -10.906864932219312,
+          0.2782935036478822
+        ],
+        [
+          0.5217064963521185,
+          11.706864932219313
+        ],
+        [
+          11.950277924923547,
+          23.13543636079074
+        ],
+        [
+          23.37884935349497,
+          34.564007789362165
+        ],
+        [
+          34.8074207820664,
+          45.992579217933596
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.10989592910809,
+          -35.09010407089191
+        ],
+        [
+          -32.68132450053666,
+          -23.66153264232048
+        ],
+        [
+          -21.25275307196523,
+          -12.23296121374905
+        ],
+        [
+          -9.824181643393805,
+          -0.8043897851776247
+        ],
+        [
+          1.6043897851776254,
+          10.624181643393806
+        ],
+        [
+          13.032961213749054,
+          22.052753071965235
+        ],
+        [
+          24.461532642320478,
+          33.48132450053666
+        ],
+        [
+          35.89010407089191,
+          44.90989592910809
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 51304,
+        "coverage": 0.7828369140625,
+        "wilson95": [
+          0.7796636600537105,
+          0.7859770124720643
+        ],
+        "common_width": 6.933010385593832,
+        "mask_file": "model-masks/model-u8-t20-v40-gaussian-source.bin",
+        "mask_sha256": "efdc930d80e385a6b158796e965e1c5ef08c7247fcd1fdba11f1ce42b9cb2ef4"
+      },
+      "box": {
+        "covered": 65120,
+        "coverage": 0.99365234375,
+        "wilson95": [
+          0.9930146994023541,
+          0.9942321196283899
+        ],
+        "common_width": 10.339053074702676,
+        "mask_file": "model-masks/model-u8-t20-v40-gaussian-box.bin",
+        "mask_sha256": "0ad880d5c01aa9e1167a16cdd2cdd0e1affaaa8b0fdab4039eabc72ac25ecbd3"
+      },
+      "ellipsoid": {
+        "covered": 65400,
+        "coverage": 0.9979248046875,
+        "wilson95": [
+          0.9975460032827328,
+          0.9982452367831436
+        ],
+        "common_width": 11.185158435867194,
+        "mask_file": "model-masks/model-u8-t20-v40-gaussian-ellipsoid.bin",
+        "mask_sha256": "6eb322b02594caa0ec0cad4af5ec8926a08f4eab32ad83f8212f91dc74b31c39"
+      },
+      "calibrated": {
+        "covered": 63645,
+        "coverage": 0.9711456298828125,
+        "wilson95": [
+          0.9698361442554619,
+          0.9723998853937801
+        ],
+        "common_width": 9.01979185821618,
+        "mask_file": "model-masks/model-u8-t20-v40-gaussian-calibrated.bin",
+        "mask_sha256": "45780c15f1c4d45f78b2689ab6fd99aa3fe5964b977145824d43035c443f7ef9"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 12341,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t20-v40-student-t3-shift",
+    "scenario": "model-u8-t20-v40",
+    "family": "student-t3-shift",
+    "users": 8,
+    "horizon": 0.02,
+    "velocity": 40.0,
+    "seed": 20274216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.903233353240228,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.06097155045255,
+          -36.12796116485872
+        ],
+        [
+          -31.63240012188112,
+          -24.699389736287287
+        ],
+        [
+          -20.20382869330969,
+          -13.270818307715862
+        ],
+        [
+          -8.775257264738263,
+          -1.8422468791444349
+        ],
+        [
+          2.6533141638331674,
+          9.586324549426996
+        ],
+        [
+          14.081885592404598,
+          21.014895977998428
+        ],
+        [
+          25.51045702097602,
+          32.44346740656985
+        ],
+        [
+          36.93902844954745,
+          43.87203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.76952653735134,
+          -34.43047346264866
+        ],
+        [
+          -33.34095510877991,
+          -23.001902034077233
+        ],
+        [
+          -21.912383680208478,
+          -11.573330605505802
+        ],
+        [
+          -10.483812251637053,
+          -0.144759176934377
+        ],
+        [
+          0.9447591769343768,
+          11.283812251637052
+        ],
+        [
+          12.373330605505807,
+          22.712383680208482
+        ],
+        [
+          23.80190203407723,
+          34.140955108779906
+        ],
+        [
+          35.23047346264866,
+          45.56952653735134
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.1925792179336,
+          -34.007420782066404
+        ],
+        [
+          -33.76400778936217,
+          -22.578849353494974
+        ],
+        [
+          -22.335436360790737,
+          -11.150277924923543
+        ],
+        [
+          -10.906864932219312,
+          0.2782935036478822
+        ],
+        [
+          0.5217064963521185,
+          11.706864932219313
+        ],
+        [
+          11.950277924923547,
+          23.13543636079074
+        ],
+        [
+          23.37884935349497,
+          34.564007789362165
+        ],
+        [
+          34.8074207820664,
+          45.992579217933596
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.10989592910809,
+          -35.09010407089191
+        ],
+        [
+          -32.68132450053666,
+          -23.66153264232048
+        ],
+        [
+          -21.25275307196523,
+          -12.23296121374905
+        ],
+        [
+          -9.824181643393805,
+          -0.8043897851776247
+        ],
+        [
+          1.6043897851776254,
+          10.624181643393806
+        ],
+        [
+          13.032961213749054,
+          22.052753071965235
+        ],
+        [
+          24.461532642320478,
+          33.48132450053666
+        ],
+        [
+          35.89010407089191,
+          44.90989592910809
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 50123,
+        "coverage": 0.7648162841796875,
+        "wilson95": [
+          0.7615537606848536,
+          0.7680477645463087
+        ],
+        "common_width": 6.933010385593832,
+        "mask_file": "model-masks/model-u8-t20-v40-student-t3-shift-source.bin",
+        "mask_sha256": "5e5fc9217badbb01e3d233321e950e87d6bc046e492aa5fc1e63db4df5003cb8"
+      },
+      "box": {
+        "covered": 60591,
+        "coverage": 0.9245452880859375,
+        "wilson95": [
+          0.9224981510775258,
+          0.926542657709949
+        ],
+        "common_width": 10.339053074702676,
+        "mask_file": "model-masks/model-u8-t20-v40-student-t3-shift-box.bin",
+        "mask_sha256": "233649a3c593625c5d2c4e6e9368ae0a5eab9dfebe2348b24475c905f641cf7d"
+      },
+      "ellipsoid": {
+        "covered": 61615,
+        "coverage": 0.9401702880859375,
+        "wilson95": [
+          0.9383285508530839,
+          0.9419604262914472
+        ],
+        "common_width": 11.185158435867194,
+        "mask_file": "model-masks/model-u8-t20-v40-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "9ef9206b1a894af7de282692e9b622c1aa4db5c08e7042a3dc4f00fd11f596da"
+      },
+      "calibrated": {
+        "covered": 58136,
+        "coverage": 0.8870849609375,
+        "wilson95": [
+          0.8846391639587395,
+          0.8894853818242695
+        ],
+        "common_width": 9.01979185821618,
+        "mask_file": "model-masks/model-u8-t20-v40-student-t3-shift-calibrated.bin",
+        "mask_sha256": "fa940e3627ac47cf89687a7c9f405c453ba63674bb7ef2ba396300b2a8292ae7"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 8013,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t20-v80-gaussian",
+    "scenario": "model-u8-t20-v80",
+    "family": "gaussian",
+    "users": 8,
+    "horizon": 0.02,
+    "velocity": 80.0,
+    "seed": 20275216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.892815106364963,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.052971550452554,
+          -35.32796116485872
+        ],
+        [
+          -31.624400121881116,
+          -23.89938973628729
+        ],
+        [
+          -20.19582869330969,
+          -12.470818307715863
+        ],
+        [
+          -8.767257264738262,
+          -1.042246879144436
+        ],
+        [
+          2.6613141638331683,
+          10.386324549426995
+        ],
+        [
+          14.089885592404599,
+          21.814895977998425
+        ],
+        [
+          25.518457020976022,
+          33.24346740656985
+        ],
+        [
+          36.947028449547446,
+          44.67203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.76952653735134,
+          -33.630473462648666
+        ],
+        [
+          -33.34095510877991,
+          -22.20190203407723
+        ],
+        [
+          -21.91238368020848,
+          -10.773330605505802
+        ],
+        [
+          -10.483812251637055,
+          0.6552408230656246
+        ],
+        [
+          0.9447591769343751,
+          12.083812251637056
+        ],
+        [
+          12.373330605505807,
+          23.512383680208487
+        ],
+        [
+          23.80190203407723,
+          34.94095510877991
+        ],
+        [
+          35.23047346264866,
+          46.369526537351334
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.1925792179336,
+          -33.20742078206641
+        ],
+        [
+          -33.76400778936217,
+          -21.778849353494977
+        ],
+        [
+          -22.335436360790737,
+          -10.350277924923544
+        ],
+        [
+          -10.906864932219314,
+          1.078293503647882
+        ],
+        [
+          0.5217064963521176,
+          12.506864932219312
+        ],
+        [
+          11.95027792492355,
+          23.935436360790746
+        ],
+        [
+          23.37884935349497,
+          35.36400778936216
+        ],
+        [
+          34.8074207820664,
+          46.79257921793359
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.09514757607842,
+          -34.304852423921574
+        ],
+        [
+          -32.66657614750699,
+          -22.876280995350143
+        ],
+        [
+          -21.238004718935564,
+          -11.447709566778718
+        ],
+        [
+          -9.80943329036414,
+          -0.01913813820729171
+        ],
+        [
+          1.6191381382072914,
+          11.409433290364138
+        ],
+        [
+          13.047709566778723,
+          22.838004718935572
+        ],
+        [
+          24.47628099535015,
+          34.266576147506996
+        ],
+        [
+          35.90485242392158,
+          45.695147576078426
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 51229,
+        "coverage": 0.7816925048828125,
+        "wilson95": [
+          0.7785133260966147,
+          0.7848386622233211
+        ],
+        "common_width": 7.7250103855938335,
+        "mask_file": "model-masks/model-u8-t20-v80-gaussian-source.bin",
+        "mask_sha256": "37b34ad0c4b38fdc9d654cd24a06778982e2b0db6d77d58034e0239b8017ec01"
+      },
+      "box": {
+        "covered": 65152,
+        "coverage": 0.994140625,
+        "wilson95": [
+          0.9935266325776034,
+          0.9946966917142984
+        ],
+        "common_width": 11.139053074702673,
+        "mask_file": "model-masks/model-u8-t20-v80-gaussian-box.bin",
+        "mask_sha256": "83e0b5feb9d5bdb750b5768ffa49a4bc26f1448172d634afd51b5e49a557cb82"
+      },
+      "ellipsoid": {
+        "covered": 65401,
+        "coverage": 0.9979400634765625,
+        "wilson95": [
+          0.9975625371955932,
+          0.9982592186596944
+        ],
+        "common_width": 11.985158435867191,
+        "mask_file": "model-masks/model-u8-t20-v80-gaussian-ellipsoid.bin",
+        "mask_sha256": "63856747cc8b17d9539e57b0274835f72f63b5ac7e53301f3b6e3dffde9ff4b9"
+      },
+      "calibrated": {
+        "covered": 63580,
+        "coverage": 0.97015380859375,
+        "wilson95": [
+          0.9688232130291791,
+          0.9714292903083358
+        ],
+        "common_width": 9.790295152156844,
+        "mask_file": "model-masks/model-u8-t20-v80-gaussian-calibrated.bin",
+        "mask_sha256": "c12178f768aa8085cc2c820f59964a4d57bc391eb5c3d1911a526db305b71339"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 12351,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t20-v80-student-t3-shift",
+    "scenario": "model-u8-t20-v80",
+    "family": "student-t3-shift",
+    "users": 8,
+    "horizon": 0.02,
+    "velocity": 80.0,
+    "seed": 20275216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.892815106364963,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.052971550452554,
+          -35.32796116485872
+        ],
+        [
+          -31.624400121881116,
+          -23.89938973628729
+        ],
+        [
+          -20.19582869330969,
+          -12.470818307715863
+        ],
+        [
+          -8.767257264738262,
+          -1.042246879144436
+        ],
+        [
+          2.6613141638331683,
+          10.386324549426995
+        ],
+        [
+          14.089885592404599,
+          21.814895977998425
+        ],
+        [
+          25.518457020976022,
+          33.24346740656985
+        ],
+        [
+          36.947028449547446,
+          44.67203883514128
+        ]
+      ],
+      "box": [
+        [
+          -44.76952653735134,
+          -33.630473462648666
+        ],
+        [
+          -33.34095510877991,
+          -22.20190203407723
+        ],
+        [
+          -21.91238368020848,
+          -10.773330605505802
+        ],
+        [
+          -10.483812251637055,
+          0.6552408230656246
+        ],
+        [
+          0.9447591769343751,
+          12.083812251637056
+        ],
+        [
+          12.373330605505807,
+          23.512383680208487
+        ],
+        [
+          23.80190203407723,
+          34.94095510877991
+        ],
+        [
+          35.23047346264866,
+          46.369526537351334
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.1925792179336,
+          -33.20742078206641
+        ],
+        [
+          -33.76400778936217,
+          -21.778849353494977
+        ],
+        [
+          -22.335436360790737,
+          -10.350277924923544
+        ],
+        [
+          -10.906864932219314,
+          1.078293503647882
+        ],
+        [
+          0.5217064963521176,
+          12.506864932219312
+        ],
+        [
+          11.95027792492355,
+          23.935436360790746
+        ],
+        [
+          23.37884935349497,
+          35.36400778936216
+        ],
+        [
+          34.8074207820664,
+          46.79257921793359
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.09514757607842,
+          -34.304852423921574
+        ],
+        [
+          -32.66657614750699,
+          -22.876280995350143
+        ],
+        [
+          -21.238004718935564,
+          -11.447709566778718
+        ],
+        [
+          -9.80943329036414,
+          -0.01913813820729171
+        ],
+        [
+          1.6191381382072914,
+          11.409433290364138
+        ],
+        [
+          13.047709566778723,
+          22.838004718935572
+        ],
+        [
+          24.47628099535015,
+          34.266576147506996
+        ],
+        [
+          35.90485242392158,
+          45.695147576078426
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 49929,
+        "coverage": 0.7618560791015625,
+        "wilson95": [
+          0.7585796887864852,
+          0.7651017732989066
+        ],
+        "common_width": 7.7250103855938335,
+        "mask_file": "model-masks/model-u8-t20-v80-student-t3-shift-source.bin",
+        "mask_sha256": "c949b9ac8ec0499c2884acfb6aded540f4f4ef80b1c25156711f113de95024b9"
+      },
+      "box": {
+        "covered": 60518,
+        "coverage": 0.923431396484375,
+        "wilson95": [
+          0.9213706831964801,
+          0.9254424729639781
+        ],
+        "common_width": 11.139053074702673,
+        "mask_file": "model-masks/model-u8-t20-v80-student-t3-shift-box.bin",
+        "mask_sha256": "54342eb9d1d88dc132bcdee0047a4639798d15f69627fb07863b46fa73a1edc0"
+      },
+      "ellipsoid": {
+        "covered": 61551,
+        "coverage": 0.9391937255859375,
+        "wilson95": [
+          0.9373382399882373,
+          0.9409977266339777
+        ],
+        "common_width": 11.985158435867191,
+        "mask_file": "model-masks/model-u8-t20-v80-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "fe0578ca06ef7d62c2132d4d738ddc89246b22ec305dfb0c44e09013433914a1"
+      },
+      "calibrated": {
+        "covered": 57898,
+        "coverage": 0.883453369140625,
+        "wilson95": [
+          0.8809741762794231,
+          0.8858876116237234
+        ],
+        "common_width": 9.790295152156844,
+        "mask_file": "model-masks/model-u8-t20-v80-student-t3-shift-calibrated.bin",
+        "mask_sha256": "0c180b3ada031342459e6c17e41237e2c4b22b527f07c63c9f4cff4662abc4c2"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 7969,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t160-v0-gaussian",
+    "scenario": "model-u8-t160-v0",
+    "family": "gaussian",
+    "users": 8,
+    "horizon": 0.16,
+    "velocity": 0.0,
+    "seed": 20276216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.9534288530347803,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.26006459463328,
+          -36.73993540536672
+        ],
+        [
+          -31.831493166061847,
+          -25.311363976795292
+        ],
+        [
+          -20.40292173749042,
+          -13.882792548223865
+        ],
+        [
+          -8.974350308918993,
+          -2.4542211196524377
+        ],
+        [
+          2.4542211196524377,
+          8.974350308918993
+        ],
+        [
+          13.882792548223868,
+          20.402921737490423
+        ],
+        [
+          25.311363976795292,
+          31.831493166061847
+        ],
+        [
+          36.73993540536672,
+          43.26006459463328
+        ]
+      ],
+      "box": [
+        [
+          -46.28920216516987,
+          -33.71079783483013
+        ],
+        [
+          -34.86063073659844,
+          -22.2822264062587
+        ],
+        [
+          -23.43205930802701,
+          -10.853654977687274
+        ],
+        [
+          -12.003487879455584,
+          0.5749164508841531
+        ],
+        [
+          -0.5749164508841531,
+          12.003487879455584
+        ],
+        [
+          10.853654977687277,
+          23.432059308027014
+        ],
+        [
+          22.2822264062587,
+          34.86063073659844
+        ],
+        [
+          33.71079783483013,
+          46.28920216516987
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.51039377157983,
+          -34.48960622842017
+        ],
+        [
+          -34.0818223430084,
+          -23.061034799848738
+        ],
+        [
+          -22.653250914436974,
+          -11.63246337127731
+        ],
+        [
+          -11.224679485865547,
+          -0.20389194270588362
+        ],
+        [
+          0.20389194270588362,
+          11.224679485865547
+        ],
+        [
+          11.632463371277314,
+          22.653250914436978
+        ],
+        [
+          23.061034799848738,
+          34.0818223430084
+        ],
+        [
+          34.48960622842017,
+          45.51039377157983
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.43685154130032,
+          -35.56314845869968
+        ],
+        [
+          -33.00828011272889,
+          -24.134577030128245
+        ],
+        [
+          -21.579708684157467,
+          -12.706005601556818
+        ],
+        [
+          -10.15113725558604,
+          -1.2774341729853917
+        ],
+        [
+          1.2774341729853917,
+          10.15113725558604
+        ],
+        [
+          12.706005601556821,
+          21.57970868415747
+        ],
+        [
+          24.134577030128245,
+          33.00828011272889
+        ],
+        [
+          35.56314845869968,
+          44.43685154130032
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 49415,
+        "coverage": 0.7540130615234375,
+        "wilson95": [
+          0.7507009732220663,
+          0.757295373105975
+        ],
+        "common_width": 6.520129189266555,
+        "mask_file": "model-masks/model-u8-t160-v0-gaussian-source.bin",
+        "mask_sha256": "ab6935b9e85bacd14ff5ef7a73e23abca8dc59404c8d139d62eb5acd075df4d6"
+      },
+      "box": {
+        "covered": 65521,
+        "coverage": 0.9997711181640625,
+        "wilson95": [
+          0.9996223666995021,
+          0.999861283885128
+        ],
+        "common_width": 12.578404330339737,
+        "mask_file": "model-masks/model-u8-t160-v0-gaussian-box.bin",
+        "mask_sha256": "3f7d743eca266335ce5e992f3e72544319f59ac3164bd8ee769118af2c0f79ad"
+      },
+      "ellipsoid": {
+        "covered": 65414,
+        "coverage": 0.998138427734375,
+        "wilson95": [
+          0.9977779287348093,
+          0.9984405323828237
+        ],
+        "common_width": 11.020787543159656,
+        "mask_file": "model-masks/model-u8-t160-v0-gaussian-ellipsoid.bin",
+        "mask_sha256": "bef48f612fc723cefdcacd7db9fd8660a686d87243c9be4a7f6beadc98fd2822"
+      },
+      "calibrated": {
+        "covered": 63642,
+        "coverage": 0.971099853515625,
+        "wilson95": [
+          0.969789384905705,
+          0.9723550973753036
+        ],
+        "common_width": 8.873703082600642,
+        "mask_file": "model-masks/model-u8-t160-v0-gaussian-calibrated.bin",
+        "mask_sha256": "d75629a56388b081c730391c52cf7bb6dc8ad36cbbb4b180d1df9bb0904b0118"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 14227,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t160-v0-student-t3-shift",
+    "scenario": "model-u8-t160-v0",
+    "family": "student-t3-shift",
+    "users": 8,
+    "horizon": 0.16,
+    "velocity": 0.0,
+    "seed": 20276216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.9534288530347803,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.26006459463328,
+          -36.73993540536672
+        ],
+        [
+          -31.831493166061847,
+          -25.311363976795292
+        ],
+        [
+          -20.40292173749042,
+          -13.882792548223865
+        ],
+        [
+          -8.974350308918993,
+          -2.4542211196524377
+        ],
+        [
+          2.4542211196524377,
+          8.974350308918993
+        ],
+        [
+          13.882792548223868,
+          20.402921737490423
+        ],
+        [
+          25.311363976795292,
+          31.831493166061847
+        ],
+        [
+          36.73993540536672,
+          43.26006459463328
+        ]
+      ],
+      "box": [
+        [
+          -46.28920216516987,
+          -33.71079783483013
+        ],
+        [
+          -34.86063073659844,
+          -22.2822264062587
+        ],
+        [
+          -23.43205930802701,
+          -10.853654977687274
+        ],
+        [
+          -12.003487879455584,
+          0.5749164508841531
+        ],
+        [
+          -0.5749164508841531,
+          12.003487879455584
+        ],
+        [
+          10.853654977687277,
+          23.432059308027014
+        ],
+        [
+          22.2822264062587,
+          34.86063073659844
+        ],
+        [
+          33.71079783483013,
+          46.28920216516987
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.51039377157983,
+          -34.48960622842017
+        ],
+        [
+          -34.0818223430084,
+          -23.061034799848738
+        ],
+        [
+          -22.653250914436974,
+          -11.63246337127731
+        ],
+        [
+          -11.224679485865547,
+          -0.20389194270588362
+        ],
+        [
+          0.20389194270588362,
+          11.224679485865547
+        ],
+        [
+          11.632463371277314,
+          22.653250914436978
+        ],
+        [
+          23.061034799848738,
+          34.0818223430084
+        ],
+        [
+          34.48960622842017,
+          45.51039377157983
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.43685154130032,
+          -35.56314845869968
+        ],
+        [
+          -33.00828011272889,
+          -24.134577030128245
+        ],
+        [
+          -21.579708684157467,
+          -12.706005601556818
+        ],
+        [
+          -10.15113725558604,
+          -1.2774341729853917
+        ],
+        [
+          1.2774341729853917,
+          10.15113725558604
+        ],
+        [
+          12.706005601556821,
+          21.57970868415747
+        ],
+        [
+          24.134577030128245,
+          33.00828011272889
+        ],
+        [
+          35.56314845869968,
+          44.43685154130032
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 49002,
+        "coverage": 0.747711181640625,
+        "wilson95": [
+          0.7443714802227072,
+          0.7510218450785137
+        ],
+        "common_width": 6.520129189266555,
+        "mask_file": "model-masks/model-u8-t160-v0-student-t3-shift-source.bin",
+        "mask_sha256": "cf5f5116a5f8cd2ff2b0ab8da12afddd98cc6b00932d57a9b8ac0e8d324a2d85"
+      },
+      "box": {
+        "covered": 62771,
+        "coverage": 0.9578094482421875,
+        "wilson95": [
+          0.9562433669855996,
+          0.9593218627182645
+        ],
+        "common_width": 12.578404330339737,
+        "mask_file": "model-masks/model-u8-t160-v0-student-t3-shift-box.bin",
+        "mask_sha256": "827866ef4d28fe00ae46734ceb1c7850ad9afec24e839de19aefe8942ee13238"
+      },
+      "ellipsoid": {
+        "covered": 61527,
+        "coverage": 0.9388275146484375,
+        "wilson95": [
+          0.9369669080467425,
+          0.9406366796296041
+        ],
+        "common_width": 11.020787543159656,
+        "mask_file": "model-masks/model-u8-t160-v0-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "913aead83ef36dfb9ca005e5732d2f9abe102bdb76777b79c826e196bdf86b33"
+      },
+      "calibrated": {
+        "covered": 58184,
+        "coverage": 0.8878173828125,
+        "wilson95": [
+          0.8853784165497337,
+          0.8902108871250124
+        ],
+        "common_width": 8.873703082600642,
+        "mask_file": "model-masks/model-u8-t160-v0-student-t3-shift-calibrated.bin",
+        "mask_sha256": "5752f0135ceeab470747e9efb38aa8812ec242070c48cba320f9cf1e11ff9424"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 9182,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t160-v40-gaussian",
+    "scenario": "model-u8-t160-v40",
+    "family": "gaussian",
+    "users": 8,
+    "horizon": 0.16,
+    "velocity": 40.0,
+    "seed": 20277216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.819359163317963,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.004990884914825,
+          -30.339935405366724
+        ],
+        [
+          -31.576419456343395,
+          -18.911363976795293
+        ],
+        [
+          -20.14784802777197,
+          -7.482792548223866
+        ],
+        [
+          -8.719276599200542,
+          3.945778880347562
+        ],
+        [
+          2.7092948293708865,
+          15.374350308918991
+        ],
+        [
+          14.137866257942319,
+          26.802921737490422
+        ],
+        [
+          25.566437686513744,
+          38.231493166061846
+        ],
+        [
+          36.995009115085175,
+          49.660064594633276
+        ]
+      ],
+      "box": [
+        [
+          -46.28920216516987,
+          -27.31079783483014
+        ],
+        [
+          -34.86063073659844,
+          -15.882226406258708
+        ],
+        [
+          -23.432059308027007,
+          -4.453654977687277
+        ],
+        [
+          -12.00348787945558,
+          6.974916450884151
+        ],
+        [
+          -0.5749164508841496,
+          18.403487879455582
+        ],
+        [
+          10.85365497768728,
+          29.832059308027013
+        ],
+        [
+          22.2822264062587,
+          41.26063073659843
+        ],
+        [
+          33.71079783483013,
+          52.68920216516986
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.51039377157983,
+          -28.089606228420166
+        ],
+        [
+          -34.0818223430084,
+          -16.661034799848736
+        ],
+        [
+          -22.653250914436974,
+          -5.232463371277312
+        ],
+        [
+          -11.224679485865547,
+          6.196108057294115
+        ],
+        [
+          0.20389194270588362,
+          17.624679485865546
+        ],
+        [
+          11.632463371277314,
+          29.053250914436976
+        ],
+        [
+          23.061034799848734,
+          40.481822343008396
+        ],
+        [
+          34.48960622842017,
+          51.910393771579834
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.23544248793833,
+          -29.364557512061662
+        ],
+        [
+          -32.806871059366905,
+          -17.935986083490235
+        ],
+        [
+          -21.37829963079548,
+          -6.507414654918808
+        ],
+        [
+          -9.949728202224051,
+          4.921156773652619
+        ],
+        [
+          1.4788432263473794,
+          16.34972820222405
+        ],
+        [
+          12.90741465491881,
+          27.77829963079548
+        ],
+        [
+          24.335986083490234,
+          39.206871059366904
+        ],
+        [
+          35.76455751206167,
+          50.635442487938334
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 50794,
+        "coverage": 0.775054931640625,
+        "wilson95": [
+          0.7718420840549483,
+          0.7782355358711208
+        ],
+        "common_width": 12.665055479548101,
+        "mask_file": "model-masks/model-u8-t160-v40-gaussian-source.bin",
+        "mask_sha256": "faf9dcaa6596862c8d8ef5f1b185c9adc7b912c563397d2fc4e263af9a0edea8"
+      },
+      "box": {
+        "covered": 65531,
+        "coverage": 0.9999237060546875,
+        "wilson95": [
+          0.999821397118201,
+          0.9999674113605411
+        ],
+        "common_width": 18.97840433033973,
+        "mask_file": "model-masks/model-u8-t160-v40-gaussian-box.bin",
+        "mask_sha256": "4246eca85d2fef1f67eec799c18876aa676ee43bfb29ef67670fd4a12871ed8d"
+      },
+      "ellipsoid": {
+        "covered": 65448,
+        "coverage": 0.9986572265625,
+        "wilson95": [
+          0.9983461267053473,
+          0.9989098712522662
+        ],
+        "common_width": 17.420787543159662,
+        "mask_file": "model-masks/model-u8-t160-v40-gaussian-ellipsoid.bin",
+        "mask_sha256": "2a6dca1689dd10c90120a10f1dfd7f84ceed4b421d24e45430dba4e4cd854773"
+      },
+      "calibrated": {
+        "covered": 63658,
+        "coverage": 0.971343994140625,
+        "wilson95": [
+          0.9700387780025667,
+          0.9725939569090208
+        ],
+        "common_width": 14.870884975876667,
+        "mask_file": "model-masks/model-u8-t160-v40-gaussian-calibrated.bin",
+        "mask_sha256": "8e88a947bdc8d5270f54abe19725101dbde999f8e27c0b84b08792ed97cc191b"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 12864,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t160-v40-student-t3-shift",
+    "scenario": "model-u8-t160-v40",
+    "family": "student-t3-shift",
+    "users": 8,
+    "horizon": 0.16,
+    "velocity": 40.0,
+    "seed": 20277216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.819359163317963,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -43.004990884914825,
+          -30.339935405366724
+        ],
+        [
+          -31.576419456343395,
+          -18.911363976795293
+        ],
+        [
+          -20.14784802777197,
+          -7.482792548223866
+        ],
+        [
+          -8.719276599200542,
+          3.945778880347562
+        ],
+        [
+          2.7092948293708865,
+          15.374350308918991
+        ],
+        [
+          14.137866257942319,
+          26.802921737490422
+        ],
+        [
+          25.566437686513744,
+          38.231493166061846
+        ],
+        [
+          36.995009115085175,
+          49.660064594633276
+        ]
+      ],
+      "box": [
+        [
+          -46.28920216516987,
+          -27.31079783483014
+        ],
+        [
+          -34.86063073659844,
+          -15.882226406258708
+        ],
+        [
+          -23.432059308027007,
+          -4.453654977687277
+        ],
+        [
+          -12.00348787945558,
+          6.974916450884151
+        ],
+        [
+          -0.5749164508841496,
+          18.403487879455582
+        ],
+        [
+          10.85365497768728,
+          29.832059308027013
+        ],
+        [
+          22.2822264062587,
+          41.26063073659843
+        ],
+        [
+          33.71079783483013,
+          52.68920216516986
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.51039377157983,
+          -28.089606228420166
+        ],
+        [
+          -34.0818223430084,
+          -16.661034799848736
+        ],
+        [
+          -22.653250914436974,
+          -5.232463371277312
+        ],
+        [
+          -11.224679485865547,
+          6.196108057294115
+        ],
+        [
+          0.20389194270588362,
+          17.624679485865546
+        ],
+        [
+          11.632463371277314,
+          29.053250914436976
+        ],
+        [
+          23.061034799848734,
+          40.481822343008396
+        ],
+        [
+          34.48960622842017,
+          51.910393771579834
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.23544248793833,
+          -29.364557512061662
+        ],
+        [
+          -32.806871059366905,
+          -17.935986083490235
+        ],
+        [
+          -21.37829963079548,
+          -6.507414654918808
+        ],
+        [
+          -9.949728202224051,
+          4.921156773652619
+        ],
+        [
+          1.4788432263473794,
+          16.34972820222405
+        ],
+        [
+          12.90741465491881,
+          27.77829963079548
+        ],
+        [
+          24.335986083490234,
+          39.206871059366904
+        ],
+        [
+          35.76455751206167,
+          50.635442487938334
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 49669,
+        "coverage": 0.7578887939453125,
+        "wilson95": [
+          0.7545941590579115,
+          0.7611531977805714
+        ],
+        "common_width": 12.665055479548101,
+        "mask_file": "model-masks/model-u8-t160-v40-student-t3-shift-source.bin",
+        "mask_sha256": "1ed5488db08fb5a797243d386d0c5ec1404bf732a5f6ad874508741750b48e18"
+      },
+      "box": {
+        "covered": 63019,
+        "coverage": 0.9615936279296875,
+        "wilson95": [
+          0.9600950524798588,
+          0.9630380929979798
+        ],
+        "common_width": 18.97840433033973,
+        "mask_file": "model-masks/model-u8-t160-v40-student-t3-shift-box.bin",
+        "mask_sha256": "3f37357b15d3ed5a8067d47fbb3c59b7baaca9b0fc9ec76852bf289c13b9c583"
+      },
+      "ellipsoid": {
+        "covered": 61899,
+        "coverage": 0.9445037841796875,
+        "wilson95": [
+          0.9427247508939651,
+          0.9462307104433432
+        ],
+        "common_width": 17.420787543159662,
+        "mask_file": "model-masks/model-u8-t160-v40-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "857a5f0ce2eec323a42a8e65cb17d27122b43080df487e5aeeb06ba2bd688a0d"
+      },
+      "calibrated": {
+        "covered": 58068,
+        "coverage": 0.88604736328125,
+        "wilson95": [
+          0.8835919448216772,
+          0.8884575272813712
+        ],
+        "common_width": 14.870884975876667,
+        "mask_file": "model-masks/model-u8-t160-v40-student-t3-shift-calibrated.bin",
+        "mask_sha256": "339df098192caa79b0eeab698beb15cdbdce4e575e83fb1da6bcbd46e76180d8"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 8399,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t160-v80-gaussian",
+    "scenario": "model-u8-t160-v80",
+    "family": "gaussian",
+    "users": 8,
+    "horizon": 0.16,
+    "velocity": 80.0,
+    "seed": 20278216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.810488538330358,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -42.940990884914825,
+          -23.93993540536672
+        ],
+        [
+          -31.512419456343398,
+          -12.511363976795291
+        ],
+        [
+          -20.08384802777197,
+          -1.082792548223864
+        ],
+        [
+          -8.655276599200544,
+          10.345778880347563
+        ],
+        [
+          2.7732948293708866,
+          21.774350308918994
+        ],
+        [
+          14.201866257942317,
+          33.20292173749043
+        ],
+        [
+          25.63043768651374,
+          44.631493166061844
+        ],
+        [
+          37.059009115085175,
+          56.060064594633275
+        ]
+      ],
+      "box": [
+        [
+          -46.28920216516987,
+          -20.910797834830134
+        ],
+        [
+          -34.86063073659844,
+          -9.482226406258704
+        ],
+        [
+          -23.432059308027007,
+          1.946345022312725
+        ],
+        [
+          -12.003487879455582,
+          13.374916450884152
+        ],
+        [
+          -0.5749164508841513,
+          24.80348787945558
+        ],
+        [
+          10.853654977687277,
+          36.23205930802701
+        ],
+        [
+          22.2822264062587,
+          47.660630736598435
+        ],
+        [
+          33.71079783483013,
+          59.089202165169866
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.51039377157983,
+          -21.68960622842016
+        ],
+        [
+          -34.0818223430084,
+          -10.261034799848735
+        ],
+        [
+          -22.653250914436974,
+          1.16753662872269
+        ],
+        [
+          -11.224679485865547,
+          12.596108057294117
+        ],
+        [
+          0.20389194270588362,
+          24.024679485865548
+        ],
+        [
+          11.632463371277312,
+          35.45325091443698
+        ],
+        [
+          23.061034799848734,
+          46.8818223430084
+        ],
+        [
+          34.489606228420165,
+          58.31039377157983
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.22211640218953,
+          -22.977883597810475
+        ],
+        [
+          -32.7935449736181,
+          -11.549312169239045
+        ],
+        [
+          -21.364973545046666,
+          -0.12074074066761575
+        ],
+        [
+          -9.936402116475241,
+          11.307830687903811
+        ],
+        [
+          1.4921693120961894,
+          22.73640211647524
+        ],
+        [
+          12.920740740667618,
+          34.16497354504667
+        ],
+        [
+          24.34931216923904,
+          45.593544973618094
+        ],
+        [
+          35.77788359781047,
+          57.022116402189525
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 49813,
+        "coverage": 0.7600860595703125,
+        "wilson95": [
+          0.7568014816061609,
+          0.7633401489075332
+        ],
+        "common_width": 19.001055479548103,
+        "mask_file": "model-masks/model-u8-t160-v80-gaussian-source.bin",
+        "mask_sha256": "7a2977d3eb5c3caf36466e462359242f0ffe0a5ec7866c1cd27001ef0429f1a6"
+      },
+      "box": {
+        "covered": 65526,
+        "coverage": 0.999847412109375,
+        "wilson95": [
+          0.999719117095571,
+          0.999917112436115
+        ],
+        "common_width": 25.378404330339734,
+        "mask_file": "model-masks/model-u8-t160-v80-gaussian-box.bin",
+        "mask_sha256": "9215f04cafdba59ea763b7d62cdafbe073f68298d5462699681fb413e76ffb2f"
+      },
+      "ellipsoid": {
+        "covered": 65453,
+        "coverage": 0.9987335205078125,
+        "wilson95": [
+          0.9984304415545064,
+          0.998978135350163
+        ],
+        "common_width": 23.820787543159668,
+        "mask_file": "model-masks/model-u8-t160-v80-gaussian-ellipsoid.bin",
+        "mask_sha256": "6361ae5d8354aa5759970b2fdb0e9c95ef6a9f1f10d18fecab72756ce0e7086d"
+      },
+      "calibrated": {
+        "covered": 63469,
+        "coverage": 0.9684600830078125,
+        "wilson95": [
+          0.9670943115552922,
+          0.9697709391575807
+        ],
+        "common_width": 21.244232804379052,
+        "mask_file": "model-masks/model-u8-t160-v80-gaussian-calibrated.bin",
+        "mask_sha256": "ac6705133bffab00a4b3374de9111da4562fddcbae25868eb9ae8b4817710cca"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 13656,
+      "loss": 0
+    }
+  },
+  {
+    "id": "model-u8-t160-v80-student-t3-shift",
+    "scenario": "model-u8-t160-v80",
+    "family": "student-t3-shift",
+    "users": 8,
+    "horizon": 0.16,
+    "velocity": 80.0,
+    "seed": 20278216,
+    "calibration_frames": 32768,
+    "test_frames": 65536,
+    "q_calibrated": 2.810488538330358,
+    "rank": 31786,
+    "bounds": {
+      "source": [
+        [
+          -42.940990884914825,
+          -23.93993540536672
+        ],
+        [
+          -31.512419456343398,
+          -12.511363976795291
+        ],
+        [
+          -20.08384802777197,
+          -1.082792548223864
+        ],
+        [
+          -8.655276599200544,
+          10.345778880347563
+        ],
+        [
+          2.7732948293708866,
+          21.774350308918994
+        ],
+        [
+          14.201866257942317,
+          33.20292173749043
+        ],
+        [
+          25.63043768651374,
+          44.631493166061844
+        ],
+        [
+          37.059009115085175,
+          56.060064594633275
+        ]
+      ],
+      "box": [
+        [
+          -46.28920216516987,
+          -20.910797834830134
+        ],
+        [
+          -34.86063073659844,
+          -9.482226406258704
+        ],
+        [
+          -23.432059308027007,
+          1.946345022312725
+        ],
+        [
+          -12.003487879455582,
+          13.374916450884152
+        ],
+        [
+          -0.5749164508841513,
+          24.80348787945558
+        ],
+        [
+          10.853654977687277,
+          36.23205930802701
+        ],
+        [
+          22.2822264062587,
+          47.660630736598435
+        ],
+        [
+          33.71079783483013,
+          59.089202165169866
+        ]
+      ],
+      "ellipsoid": [
+        [
+          -45.51039377157983,
+          -21.68960622842016
+        ],
+        [
+          -34.0818223430084,
+          -10.261034799848735
+        ],
+        [
+          -22.653250914436974,
+          1.16753662872269
+        ],
+        [
+          -11.224679485865547,
+          12.596108057294117
+        ],
+        [
+          0.20389194270588362,
+          24.024679485865548
+        ],
+        [
+          11.632463371277312,
+          35.45325091443698
+        ],
+        [
+          23.061034799848734,
+          46.8818223430084
+        ],
+        [
+          34.489606228420165,
+          58.31039377157983
+        ]
+      ],
+      "calibrated": [
+        [
+          -44.22211640218953,
+          -22.977883597810475
+        ],
+        [
+          -32.7935449736181,
+          -11.549312169239045
+        ],
+        [
+          -21.364973545046666,
+          -0.12074074066761575
+        ],
+        [
+          -9.936402116475241,
+          11.307830687903811
+        ],
+        [
+          1.4921693120961894,
+          22.73640211647524
+        ],
+        [
+          12.920740740667618,
+          34.16497354504667
+        ],
+        [
+          24.34931216923904,
+          45.593544973618094
+        ],
+        [
+          35.77788359781047,
+          57.022116402189525
+        ]
+      ]
+    },
+    "methods": {
+      "source": {
+        "covered": 49530,
+        "coverage": 0.755767822265625,
+        "wilson95": [
+          0.752463591168176,
+          0.759042070942152
+        ],
+        "common_width": 19.001055479548103,
+        "mask_file": "model-masks/model-u8-t160-v80-student-t3-shift-source.bin",
+        "mask_sha256": "88d1aacac0cd390d2f727ac0df72777e79b5dff89ec42097747d4f946e954a51"
+      },
+      "box": {
+        "covered": 63096,
+        "coverage": 0.9627685546875,
+        "wilson95": [
+          0.9612916999814859,
+          0.9641911612810142
+        ],
+        "common_width": 25.378404330339734,
+        "mask_file": "model-masks/model-u8-t160-v80-student-t3-shift-box.bin",
+        "mask_sha256": "0d6bd301453e8698b593a9e74dd19c7592cfdb67557f4832bdfdb21052ff32c3"
+      },
+      "ellipsoid": {
+        "covered": 61987,
+        "coverage": 0.9458465576171875,
+        "wilson95": [
+          0.9440875467019485,
+          0.9475533041035444
+        ],
+        "common_width": 23.820787543159668,
+        "mask_file": "model-masks/model-u8-t160-v80-student-t3-shift-ellipsoid.bin",
+        "mask_sha256": "c65fd5a7545df49f201ed2453837b125582a238f752fbc2391f8ea5e75368d06"
+      },
+      "calibrated": {
+        "covered": 58220,
+        "coverage": 0.88836669921875,
+        "wilson95": [
+          0.8859328774102809,
+          0.8907549946832679
+        ],
+        "common_width": 21.244232804379052,
+        "mask_file": "model-masks/model-u8-t160-v80-student-t3-shift-calibrated.bin",
+        "mask_sha256": "f289b572702190954b016b44c8b4be42fc093a305af38e91b83fb2d5d62af7c6"
+      }
+    },
+    "paired_source_calibrated": {
+      "fix": 8690,
+      "loss": 0
+    }
+  }
+]

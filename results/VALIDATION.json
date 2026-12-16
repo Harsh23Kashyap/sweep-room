@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "model_binary_decisions": 9437184,
+  "model_max_bound_difference": 7.105427357601002e-15,
+  "recorded_windows": 56903,
+  "input_hashes_verified": true,
+  "independence": "No collector or math-helper imports. Independent extrema, quantiles, causal least-squares, eligibility and saved coverage checks."
+}

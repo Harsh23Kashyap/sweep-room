@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "random_polynomial_checks": 1500,
+  "max_extrema_difference": 5.551115123125783e-17,
+  "chi3_closed_form_cdf_checks": 3,
+  "causal_fit_max_error": 4.523492691532738e-12,
+  "known_interior_peak": 0.05,
+  "scope": "Frame/anchor arithmetic; no hardware or radio capacity."
+}
