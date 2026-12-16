@@ -11,11 +11,11 @@ Python 3.12+ and the pinned dependencies are required. The curated public reposi
 ```sh
 python -m pip install -r requirements.txt
 python preflight.py
-python check.py
+python check_portable.py
 python analyse.py
 python study.py --out repeat
-python check.py --out repeat
-python check_repeat.py
+python check_portable.py --out repeat
+python check_repeat_portable.py
 python project_site.py
 node --check site/app.mjs
 python scripts/build_site.py
@@ -31,3 +31,5 @@ The browser uses saved results; it performs no live radio inference. Review note
 - [XR dataset v1.2.0](https://zenodo.org/records/10836884), CC BY 4.0. The extracted positions and their derived outputs retain this attribution. Only the first scene/minute of all 33 users and three applications is selected. No SSQ, demographics or health records are included.
 
 Original code is MIT-licensed. Dataset attribution and CC BY terms are in DATA_LICENSE.md. Papers are linked, not redistributed. Full-object MD5 is provider metadata, not a verified checksum; acquired range and derived-input SHA-256 hashes are in data/SOURCE.json and INPUT_SEALS.json.
+
+See NUMERICAL_PORTABILITY.md for the preserved first cloud assertion failure and bounded correction.

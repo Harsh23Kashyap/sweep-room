@@ -1,0 +1,5 @@
+# First cloud failure and bounded portability correction
+
+First public head01238289e669caae2a8b50080a1edc72117eced9, Actions run49818604069, failed at the independent check's exact equality of recomputed arctan2/unwrap extrema with saved macOS angles. The original checker, scientific outputs, fixed inputs and seals are retained unchanged. The preflight also recorded platform-dependent causal-fit roundoff (macOS4.52e-12, Linux6.23e-12). Failure is preserved in the private publication receipt.
+
+check_portable.py retains the same independent algorithm and adds only absolute1e-10degree tolerance for those observed floating extrema, as already specified prospectively for numerical reproduction. The original strict checker remains available. check_repeat_portable.py compares every first-collection file with fresh outputs: all finite numeric floating values within absolute1e-10; integer, string, boolean, split/case identity and binary coverage masks exact. It reports the maximum difference and fails on any excess. No outcome, interval, radius, mask, split or source selection is retuned. Raw inputs and all original scientific seals must remain unchanged.

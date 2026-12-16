@@ -25,19 +25,19 @@ jobs:
       - run: |
           python -m pip install -r requirements.txt
           python preflight.py
-          python check.py
+          python check_portable.py
           python check_projection.py
           python analyse.py
           python study.py --out repeat
-          python check.py --out repeat
-          python check_repeat.py
+          python check_portable.py --out repeat
+          python check_repeat_portable.py
           node --check site/app.mjs
           python scripts/build_site.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: cloud-reproduction-evidence
-          path: REPRODUCTION.json
+          path: REPRODUCTION_PORTABLE.json
           if-no-files-found: ignore
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
