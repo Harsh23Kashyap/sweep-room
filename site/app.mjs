@@ -58,7 +58,7 @@ function aggregate(){
 }
 function note(message){$('note-status').textContent=message;}
 function act(action){
- if(action==='retry'){load();return;}if(!example)return;
+ if(action==='retry'){load(true);return;}if(!example)return;
  if(action==='play'){if(timer){stop();return;}if(matchMedia('(prefers-reduced-motion: reduce)').matches){note('Reduced motion is enabled. Use Step to inspect each position.');return;}if(position===Number($('position').max))position=0;$('play').textContent='Pause';timer=setInterval(()=>{position++;render();if(position>=Number($('position').max))stop();},100);}
  if(action==='step'){stop();position=Math.min(position+1,Number($('position').max));render();}
  if(action==='reset'){stop();position=0;render();}
@@ -73,12 +73,22 @@ document.addEventListener('click',e=>{const action=e.target.closest('[data-actio
 document.addEventListener('change',e=>{if(['application','horizon','users','model-horizon','velocity','family'].includes(e.target.id))options();if(['example','model-example'].includes(e.target.id))choose();});
 document.addEventListener('input',e=>{if(e.target.id==='position'){stop();position=Number(e.target.value);render();}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)stop();}).observe($('workbench'));matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',stop);
-async function load(){
- $('loading').hidden=false;$('error').hidden=true;$('loaded').hidden=true;
+function resumeAfterRetry(retry) {
+  if (document.activeElement !== retry) return;
+  const title = document.querySelector('h1');
+  title.tabIndex = -1;
+  title.focus();
+}
+async function load(retrying = false) {
+ const retry = document.querySelector('[data-action="retry"]');
+ if (retry.getAttribute('aria-disabled') === 'true') return;
+ if (retrying) retry.setAttribute('aria-disabled', 'true');
+
+ $('loading').hidden=false;if(!retrying)$('error').hidden=true;$('loaded').hidden=true;
  try{const response=await fetch('study.json',{cache:'no-cache'});if(!response.ok)throw Error(`HTTP ${response.status}`);data=await response.json();if(data.model.length!==36||!data.recorded.length)throw Error('Missing study records');
  $('validation-text').textContent='Independent validation checked 9,437,184 saved model decisions and all 56,903 eligible recorded windows, including raw-input hashes, causal predictors, range bounds and missing-window rules.';
  const rejected=data.ledger.reduce((a,r)=>a+r.candidate_windows-r.eligible_windows,0),candidates=data.ledger.reduce((a,r)=>a+r.candidate_windows,0);$('ledger').textContent=`${candidates.toLocaleString()} candidate windows; ${candidates-rejected} eligible; ${rejected.toLocaleString()} excluded by finite-position or continuous-interval rules. Reasons can overlap. See the repository ledger for every person/application/horizon.`;
  $('loaded').hidden=false;options();
- }catch(error){$('error').hidden=false;}finally{$('loading').hidden=true;}
+ resumeAfterRetry(retry);$('error').hidden=true;}catch(error){$('error').hidden=false;}finally{$('loading').hidden=true;retry.removeAttribute('aria-disabled');}
 }
 load();
