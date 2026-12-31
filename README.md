@@ -1,5 +1,7 @@
 # Sweep Room
 
+[Study website](https://harsh23kashyap.github.io/sweep-room/)
+
 Replay saved XR head motion, compare angular margins and export a trace-specific review. This is an extension study of framewise angular uncertainty inspired by Domae, Pehlivan and Cabric's true-time-delay beamforming paper. It is not a complete radio simulator or paper reproduction.
 
 The main finding is a tradeoff: at 160 ms, calibration reduces held-out participant-average range from 6.68° to 0.52°, while sampled coverage drops from 100% to 96.1%. The authored multi-user model and frozen distribution-shift stress test are separate from the recorded evidence. See [FINDINGS.md](FINDINGS.md), [PROTOCOL.md](PROTOCOL.md) and [PAPER_NOTES.md](PAPER_NOTES.md).
