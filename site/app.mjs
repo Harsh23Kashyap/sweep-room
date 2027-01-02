@@ -32,6 +32,8 @@ function render(){
  const path=values=>values.map((a,i)=>`${i?'L':'M'}${X(times[i]).toFixed(3)},${Y(a).toFixed(3)}`).join(' ');
  let grid='';for(let i=0;i<5;i++){let v=lo+(hi-lo)*i/4;grid+=`<line x1="70" x2="720" y1="${Y(v)}" y2="${Y(v)}" stroke="#ded8ca"/><text x="60" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="#655d52">${number(v,2)}</text>`;}
  $('trace').innerHTML=`<title id="trace-title">${domain==='recorded'?'Recorded head departure angle':'Simulated first-user angular trajectory'}</title><desc id="trace-description">${escape(names[method])} spans ${number(b[0],3)} to ${number(b[1],3)} degrees. This entire ${domain==='recorded'?'recorded frame':'simulated all-user frame'} ${example.covered[method]?'is covered':'is not covered'}. Plot shows ${domain==='recorded'?'one recorded person':'the first user only; all-user coverage is evaluated separately'}.</desc>${grid}<rect x="70" y="${Y(b[1])}" width="650" height="${Y(b[0])-Y(b[1])}" fill="${colors[method]}" fill-opacity=".13"/><line x1="70" x2="720" y1="${Y(b[0])}" y2="${Y(b[0])}" stroke="${colors[method]}"/><line x1="70" x2="720" y1="${Y(b[1])}" y2="${Y(b[1])}" stroke="${colors[method]}"/><path d="${path(means)}" fill="none" stroke="#365d91" stroke-width="2" stroke-dasharray="6 4"/><path d="${path(observed)}" fill="none" stroke="#176b6a" stroke-width="3"/><line x1="${X(times[position])}" x2="${X(times[position])}" y1="35" y2="285" stroke="#302922" stroke-dasharray="3 4"/><circle cx="${X(times[position])}" cy="${Y(observed[position])}" r="6" fill="#176b6a" stroke="#fffdf8" stroke-width="2"/><text x="70" y="18" font-size="13" fill="#655d52">Angle (degrees)</text><text x="70" y="312" font-size="12" fill="#655d52">0</text><text x="720" y="312" text-anchor="end" font-size="12" fill="#655d52">${number(example.horizon*1000,0)} ms</text>`;
+ $('phone-angle-range').textContent=`${number(lo,2)} to ${number(hi,2)}`;
+ $('phone-time-end').textContent=`${number(example.horizon*1000,0)} ms`;
  $('clock').textContent=number(times[position]*1000,0)+' ms';$('region-legend').style.color=colors[method];
  $('plot-caption').textContent=domain==='recorded'?'Future positions are checked only at published 4 ms samples. The causal predictor uses the preceding 80 ms.':'First user shown. Continuous quadratic extrema, including turning points, determine coverage for every simulated user.';
  $('methods').innerHTML=Object.keys(names).map(m=>{
@@ -53,6 +55,22 @@ function aggregate(){
  const max=Math.max(...rows.map(r=>r.width));let body='<title id="aggregate-title">Angular width and whole-frame coverage</title><desc id="aggregate-description">'+escape(description)+' The accompanying table provides exact values.</desc>';
  rows.forEach((r,i)=>{let y=45+i*60;body+=`<text x="10" y="${y}" font-size="14" fill="#302922">${names[r.m]}</text><rect x="230" y="${y-17}" width="${370*r.width/max}" height="22" fill="${colors[r.m]}"/><text x="620" y="${y}" font-size="14" fill="#302922">${number(r.width,3)}°</text><text x="740" y="${y}" font-size="14" fill="#302922">${pct(r.coverage)}</text>`;});
  body+='<text x="230" y="285" font-size="13" fill="#655d52">Angular width (degrees), zero baseline</text><text x="725" y="285" font-size="13" fill="#655d52">Coverage</text>';$('aggregate').innerHTML=body;
+ $('phone-coverage').replaceChildren(...rows.map(({m,width,coverage})=>{
+  const row=document.createElement('li');
+  const label=document.createElement('strong');
+  label.textContent=names[m];
+  const value=document.createElement('span');
+  value.textContent=`${number(width,3)}° wide · ${pct(coverage)} covered`;
+  const track=document.createElement('span');
+  track.className='phone-angle-track';
+  track.setAttribute('aria-hidden','true');
+  const bar=document.createElement('span');
+  bar.style.width=`${100*width/max}%`;
+  bar.style.backgroundColor=colors[m];
+  track.append(bar);
+  row.append(label,value,track);
+  return row;
+ }));
  $('aggregate-caption').textContent=domain==='recorded'?'Participant-average width and sampled future coverage. Bars show width only; coverage is printed separately.':'Common angular width and simulated all-user continuous-frame coverage. Gaussian calibration is frozen under the Student-t shift.';
  $('summary-table').innerHTML='<table><caption>Exact values for this condition</caption><thead><tr><th>Method</th><th>Mean width</th><th>Coverage</th></tr></thead><tbody>'+rows.map(r=>`<tr><th>${names[r.m]}</th><td>${number(r.width,6)}°</td><td>${pct(r.coverage)}</td></tr>`).join('')+'</tbody></table>';
 }
